@@ -1,0 +1,76 @@
+# Contests
+
+## Contests included
+
+| Region | Contests |
+| --- | --- |
+| **Worldwide** | CQ WW DX (CW, SSB) · CQ WPX (CW, SSB) · CQ 160 (CW, SSB) · IARU HF World Championship · CWops CWT |
+| **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA VK Shires · Oceania DX (CW, SSB) · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
+| **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL Field Day |
+| **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) |
+| **Europe** | WAE DX (CW, SSB) · RSGB IOTA · YUDX |
+| **Any** | **Generic contest**, for events that aren't listed |
+
+Several have been checked against real N1MM+ logs and score the same; others are written from the published rules. The
+[CHANGELOG](https://github.com/ezypezy22/qsoxchange/blob/main/CHANGELOG.md) says which. **Check the current rules before each
+contest**: they change from year to year. Contests whose rules or scoring you want to change can be overridden; see
+[Custom contests](Custom-Contests).
+
+The worldwide and ARRL contests need the country file (it downloads by itself).
+
+## Setting up a contest log
+
+**Log ▾ › New log…**, pick the contest, then fill in:
+
+- **Start time** and **your callsign**;
+- your **category** (single or multi-operator, power, and so on, as the contest has them) and any **overlay** (WIA contests offer
+  Youth, Rookie and YL);
+- **what you send**: your zone, state, section, shire, IOTA reference, age, name and number, or whatever the contest's exchange is;
+- **time zone**, for contests scored by local time (Remembrance Day's 01:00–06:00 triple points). It defaults to this computer's
+  offset on the contest date: change it if your clock is on UTC or you're away from home.
+- **Separate serial numbers on each band**: ticked for you when the category needs it (see below), and changeable by hand.
+
+The setup is under **Settings › Log setup** afterwards.
+
+### Serial numbers per band (WIA)
+
+Where the rules restart serial numbers at 001 on each band, choosing that category ticks **Separate serial numbers on each band**:
+any multi-operator entry in the VHF-UHF Field Day, multi-two and multi-multi in John Moyle, and multi-multi in Trans-Tasman.
+Changing back to a one-series category clears it.
+
+## While you operate
+
+- The check line shows **DUPE**, the points and any **new multiplier** as you type.
+- **Dupes** follow each contest's re-work rules: time intervals, time blocks, or a new grid square. A dupe shows how long until the
+  station can be worked again ("in 60 mins", counting down), and the log shows a ⏱ countdown beside each such contact.
+- **Distance scoring** works from 6, 8 or 10-character Maidenhead locators. See
+  [Radial distance scoring](https://github.com/ezypezy22/qsoxchange/blob/main/docs/radial-distance-scoring.md).
+- Exchange boxes check what you type: a code that isn't on the contest's list is flagged. For lists such as shires, typing part of a
+  code or a name offers matches (arrows choose, Enter/Space/Tab takes one).
+- Where the exchange is an NZART branch number, it fills in from your last contact with that station.
+- The running score is in the side panel and in [Contest info](Contest-Tools).
+
+## Exchanges at a glance
+
+Some contests take the exchange in one box, typed with spaces:
+
+| Contest | Type it as |
+| --- | --- |
+| ARRL Sweepstakes | the serial in its box, then `A 72 CT` (precedence, check, section) |
+| ARRL Field Day | `3A CT` (class and section) |
+| CWops CWT | `BOB 1234` (name and number) |
+| VK Shires | `BU4` from VK, a CQ zone such as `32` from DX |
+| RSGB IOTA | `OC-001` (with or without the hyphen), or nothing from a non-island station |
+
+## The generic contest
+
+For events that aren't in the list (QRP hours, a sprint whose exchange is the temperature): name it, set its length and bands, and
+choose the exchange: nothing, a serial, a grid locator, or a text field. RST is optional. Nothing is a dupe and nothing is scored;
+the side panel counts contacts, and Cabrillo lists that count as the claimed score.
+
+## See also
+
+- [Contest tools](Contest-Tools): Contest info, rate graph, Cabrillo, score sheets, QTCs
+- [VK Shires and NZART contests](VK-Shires-and-NZART)
+- [Keyer](Keyer): CQ, exchange and TU messages on the F-keys
+- [Shared logging](Shared-Logging): multi-operator stations

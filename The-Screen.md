@@ -1,0 +1,58 @@
+# The screen
+
+## The title bar
+
+QSOXchange's window has no frame: the header is its title bar. Drag it to move the window and double-click it to maximise. Along it:
+
+- **Log ▾**: new, open and import logs, open or make a database, export, and in a contest its Cabrillo, score sheet and QTCs.
+- **Share ▾**: share the open log or join one (see [Shared logging](Shared-Logging)).
+- **The view switch**: Minimal, Standard or Advanced (below).
+- **Settings**, **Radio…**, **Rotator…**, **Keyer…**, **Mission control** and **About**.
+- **The DXpedition ticker and messages.**
+- **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
+  exports always use UTC.
+- **The accent colour slider**: drag it to recolour the whole interface; double-click it to go back to amber.
+- **The sun/moon icon**: dark or light appearance.
+
+In a narrow window, buttons that don't fit go into a **More ▾** menu.
+
+## Three views
+
+The switch in the title bar chooses how much is on screen. Each view remembers which panels you've hidden or shown in it.
+
+| View | What's on screen |
+| --- | --- |
+| **Minimal** | The entry line and the log (with the score and time in a contest), in a small window of its own. No side column. |
+| **Standard** | Adds the side column: DXCC countries, By band, Contest info, the DX cluster, the world map and Worked before. |
+| **Advanced** | Everything: also Conditions, DXpeditions, Chat, the Rotator and the [band spectrum](Band-Spectrum). |
+
+In Minimal you're still told when you're spotted: a red **SPOTTED** alert in the corner for 30 seconds (click it to go to the
+frequency), and a notification if QSOXchange isn't in front. Leaving Minimal puts the window back as it was.
+
+## Panels
+
+The main column holds the band spectrum, the entry line and the log. The side column holds the tiles: DX cluster, DXpeditions,
+chat, map, conditions, scores, Worked before and the rest.
+
+- **Reorder**: drag a panel by the grip on its top edge (side tiles also by their titles). A line shows where it will go.
+- **Hide**: point at a side panel and click the small **✕** on its top edge. Hidden panels are listed at the foot of the column
+  (**＋ DX cluster** and so on) to bring them back.
+- **Fill the column**: double-click a panel's title. Double-click again to open it in a window of its own. **⤡ Back** (or Esc)
+  returns it.
+- **Pop out**: many panels can be opened in their own window, for a second screen. **Pop back in** (or closing the window) puts the
+  panel back.
+- **Widen the side column** by dragging its edge. Log columns can be resized by dragging their header edges (double-click resets).
+- **About › Reset panel layout** puts the view you're in back to how it started.
+
+## Mission control
+
+**Mission control** opens a dashboard in a window of its own, for a second screen or a projector: the score (or today's contacts
+and countries), a rate gauge with your last and best hour, contacts by band in the last hour, the latest contacts sliding in, the
+contest's time to go, and the live world map. **Full screen** (or F11) fills the screen; Esc leaves it.
+
+## Appearance
+
+- Dark by default; the sun/moon icon switches to light.
+- The accent colour slider recolours buttons, highlights and (unless you pick a fixed colour) the band spectrum.
+- When your computer is set to reduce animations, QSOXchange keeps still: no sweeps, ripples or sparks.
+- The window reopens at the size and place it was closed at.

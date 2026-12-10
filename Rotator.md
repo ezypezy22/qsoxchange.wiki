@@ -1,0 +1,46 @@
+# Rotator
+
+## Connecting
+
+**Rotator…** in the title bar connects to:
+
+- **A controller on a USB or serial port (Hamlib)**: QSOXchange runs Hamlib's `rotctld` (included in the Windows installer). Choose
+  **Other…** to enter a network address and port, such as `10.43.10.235:10010`, for a controller on a serial server (a Lantronix
+  XPort, for one). Most of these take one connection at a time.
+- **A rotctld already running**.
+- **PstRotator**.
+
+Also set:
+
+- **Beamwidth**: drawn as a wedge on the compass (0 for just the needle).
+- **Travel**: 0 to 360° unless your rotator goes further, such as 0 to 450° for one that overlaps north.
+- **Presets**: up to a few named headings, shown as buttons on the tile (**Add preset**).
+
+## The Rotator tile
+
+In the **Advanced** view. It shows where the antenna points on a compass.
+
+- **Click the compass** to turn there.
+- **SP** and **LP**: turn to the call on the entry line by the short or long path. The one sent lights up.
+- **Type a heading** and press Enter; **Stop** stops it.
+- **180°** turns round from where it's pointing (or going). **↺** and **↻** beside it choose the direction. A turn that would pass
+  either end of the travel isn't sent.
+- **Presets**: buttons you name and give a heading, for directions you use often or where to park.
+- **The sun**: a marker at its bearing while it's up, and **☀** turns the antenna to it.
+
+## From elsewhere
+
+- **Right-click** a spot or a contact: **Turn rotator to…**.
+- **Alt-click** on the [world map](World-Map) turns there, and the map draws where the beam points.
+
+## Keys
+
+As in N1MM+. On a Mac, Alt is the Option key.
+
+| Key | Does |
+| --- | --- |
+| Alt+J | Turn to the call on the entry line, short path |
+| Alt+L | Turn to it by the long path |
+| Ctrl+Alt+J | Stop |
+| Alt+T | Short path; press again to switch between long and short |
+| Shift+Alt+T | Long path |

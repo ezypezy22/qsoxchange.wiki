@@ -1,0 +1,70 @@
+# General logging and DXCC
+
+A **General logging (DX)** log is an everyday logbook: no contest period, no scoring and no dupes. It covers every band from 2190 m
+up, with ADIF modes (SSB, CW, FT8, FT4, RTTY…), and each contact can have a name, QTH, comment, and QSL card, LoTW and eQSL status.
+
+Countries come from the **cty.csv** country file. It downloads by itself when missing or more than a week old; you can also fetch
+it under **Settings › Country file**.
+
+## As you type a call
+
+The entry line shows the station's DXCC country, continent and CQ/ITU zones, and whether it's:
+
+- **ATNO**: an all-time new one, a country not in your log;
+- **new on this band**, or **new on this mode** (Phone, CW or Data).
+
+The marks under the band buttons show where the station and its country have been worked and confirmed.
+
+## The side panel
+
+- **DXCC countries**: countries worked and confirmed overall, and buttons for **Award progress**, **▶ Time-lapse** and
+  **Year in review**.
+- **By band**: worked and confirmed by band and by Phone, CW and Data, and **When bands open**.
+- **Worked before**: your earlier contacts with the call being typed.
+
+The From and To dates above the log narrow the log and these counts (for example, contacts since 1 January 2026).
+
+## "New one!"
+
+Log a first contact with a country, or with a country on a new band or mode, and it's celebrated: a **NEW ONE!**, **NEW BAND!** or
+**NEW MODE!** banner with sparks, and rings from the country on the world map. Reaching 100, 150, 200, 250, 275 or 300 countries,
+or the Honor Roll's 331, gets a bigger show. Click to dismiss.
+
+## Award progress
+
+**Award progress** on the DXCC tile shows every current DXCC entity against your log, in **Mixed**, **Phone**, **CW** and **Data**:
+
+- confirmed and worked counts;
+- how many more for **DXCC** (100), the **Honor Roll** and **#1 Honor Roll**;
+- the **DXCC Challenge** (band-countries, 160 to 6 m) and **5-Band DXCC**.
+
+A grid shows each country on each band (**W** worked, **✓** confirmed) and an **Any** column for any band. Search it, filter it to
+what's not confirmed or not worked, and narrow it with the band and **Any mode** filters.
+
+"Confirmed" means by LoTW or QSL card, as the ARRL counts it. A tick adds QRZ.com confirmations.
+
+**Over time** charts countries worked and confirmed, month by month, with DXCC's 100 marked.
+
+## When bands open
+
+On the By band tile: a chart of your contacts by band and UTC hour, shaded by how many, showing when each band has been open from
+your station. Filter by continent, mode and month (for the seasons). Point at an hour for its count and top countries; **Show
+numbers** writes the counts in.
+
+## Time-lapse
+
+**▶ Time-lapse** replays your whole log on a world map: each contact glows where the station was, countries light up as they're
+first worked, and the month, contacts and DXCC count run along the top. Play, pause, use the slider, choose 20, 40 or 80 seconds,
+and **Save video** records it as a WebM.
+
+## Year in review
+
+**Year in review** tells a year on the air in seven story cards: contacts, countries and the new ones, the furthest contact, the
+busiest day and hour, the favourite band and mode, the rarest catch, and the year in numbers. They move on by themselves (or click,
+or use the arrow keys). **Save this card** saves one as a square picture.
+
+## See also
+
+- [Online logbooks and confirmations](Online-Logbooks-and-Confirmations): getting confirmations in.
+- [DX cluster and spots](DX-Cluster-and-Spots): finding the countries you need.
+- [World map](World-Map): the DXCC layer colours the map by worked and confirmed.
