@@ -23,6 +23,9 @@ else can chat as you.
   until you turn it on.
 - **Notifications**: when QSOXchange isn't in front, the chat is hidden or the message is in another room, a message shows as a
   system notification (and flashes the taskbar button on Windows). Turn them off in **Settings › Chat**.
+- **Ping**: when you're in another program, a message from someone else plays a short, quiet two-note ping (once for a burst of
+  messages). Turn it off, or hear it with **Test**, in **Settings › Chat**. If it stays silent, click anywhere in QSOXchange once
+  after starting it: some systems hold back sound until the window has been used. *New in the release after 26.12.23.*
 - Hiding the Chat panel keeps you connected and online, but quiet: no notifications while it's hidden.
 
 The chat panel is in the **Advanced** view, and can be popped out.

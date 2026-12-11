@@ -9,7 +9,7 @@ are kept here too; **About › Run the setup guide…** goes through it again.
 | **Integrations** | **QRZ.com** (lookups and the QRZ Logbook), **Club Log**, **LoTW** and **eQSL**. See [Online logbooks and confirmations](Online-Logbooks-and-Confirmations). |
 | **Confirmations** | Fetching confirmations by itself, and reading them from an ADIF file. |
 | **DX cluster** | The cluster and login, spot filters (bands, modes, time), your own-spot alert and **Test the alert**, the Reverse Beacon Network and PSK Reporter. See [DX cluster and spots](DX-Cluster-and-Spots). |
-| **Chat** | The chat server, turning chat and its notifications on and off. See [Chat](Chat). |
+| **Chat** | The chat server, turning chat, its notifications and its ping on and off. See [Chat](Chat). |
 | **WSJT-X** | Listening for WSJT-X and JTDX. See [WSJT-X and JTDX](WSJT-X-and-JTDX). |
 | **Backups** | **Back up now**, how many to keep, where, and the newest backup's time. See [Your data and backups](Your-Data-and-Backups). |
 | **Country file** | The cty.csv country file: when it was downloaded, and **Download**. |
