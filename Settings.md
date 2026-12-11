@@ -22,7 +22,7 @@ when missing.
 
 ## Elsewhere
 
-- **Radio…**, **Rotator…** and **Keyer…** in the title bar: see [Radio control](Radio-Control), [Rotator](Rotator) and [Keyer](Keyer).
+- **Radio…**, **Rotator…**, **Antenna…** and **Keyer…** in the title bar: see [Radio control](Radio-Control), [Rotator](Rotator), [Antenna](Antenna) and [Keyer](Keyer).
 - **About**: version and licence, updates, **Open my database when QSOXchange starts**, **Reset panel layout**, **Run the setup
   guide…** and **Copy diagnostics report**.
 

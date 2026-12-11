@@ -8,7 +8,7 @@ QSOXchange's window has no frame: the header is its title bar. Drag it to move t
 - **Share ▾**: share the open log or join one (see [Shared logging](Shared-Logging)).
 - **View ▾**: Minimal, Standard or Advanced (below), and **Reset panel layout**. (Before the release after 26.12.22, three Min, Std
   and Adv buttons.)
-- **Settings**, **Radio…**, **Rotator…**, **Keyer…**, **About**, **Awards** (see [Awards](Awards)) and **Mission control**.
+- **Settings**, **Radio…**, **Rotator…**, **Antenna…** (see [Antenna](Antenna)), **Keyer…**, **About**, **Awards** (see [Awards](Awards)) and **Mission control**.
 - **The DXpedition ticker and messages.**
 - **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
   exports always use UTC.
