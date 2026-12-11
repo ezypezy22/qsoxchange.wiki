@@ -26,7 +26,7 @@
 - [Radio control](Radio-Control)
 - [Keyer](Keyer)
 - [Rotator](Rotator)
-- [Antenna (UltraBeam)](Antenna)
+- [Antenna (UltraBeam, SteppIR)](Antenna)
 - [WSJT-X and JTDX](WSJT-X-and-JTDX)
 
 **Reference**
