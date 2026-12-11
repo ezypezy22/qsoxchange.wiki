@@ -35,6 +35,10 @@ link on each award opens them.
   band's heading to pick it. Point at a name for the first contact that worked it.
 - **Filters**: search; show everything, what's not confirmed, what's worked but not confirmed, or what's not worked; one mode (FT8,
   say); one band.
+- **Year and continent**: **All years** or one year, and **All continents** or one. Everything in the window then counts only the
+  contacts made in that year, or with stations on that continent: the cards down the left, the mode boxes, the grid and the claim
+  list. The line above the grid says what it's limited to ("3 more confirmed for the award (100) with Europe, in 2025"). Handy for
+  seeing what you worked this year, or which countries in Africa you still need. *New in the release after 26.12.23.*
 - **Claim list**: each confirmed one with the first contact that confirms it (on the band chosen, if any) and how it's confirmed.
   **Copy as CSV** puts it on the clipboard for a spreadsheet or an application.
 - **More DXCC…** (DXCC only) opens the DXCC window, with the DXCC Challenge, 5-Band DXCC and countries over time. See
@@ -58,7 +62,7 @@ Confirmations come from [your online logbooks](Online-Logbooks-and-Confirmations
 | VUCC, Grid squares | the received grid locator |
 | Worked All States | the contact's **State**; Alaska and Hawaii count by their DXCC entity, and Washington DC counts for Maryland |
 | IOTA | the contact's **IOTA** reference |
-| DX Marathon | the DXCC country and CQ zone, for contacts in the year you choose |
+| DX Marathon | the DXCC country and CQ zone, for contacts in the year you choose (beside the filters; it can't be **All years**) |
 
 ### State and IOTA
 

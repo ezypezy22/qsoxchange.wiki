@@ -8,7 +8,11 @@ call, band, mode (Phone, CW or Data) and time; a confirmation never adds a conta
 - **Lookups**: your QRZ.com login fills in a station's name, location and grid as you type, on the Look up card, and with **Look up
   on QRZ** in the edit window. A free account gives only name and country; the grid and city need an XML subscription.
 - **QRZ Logbook**: with its API key, **Upload new contacts** sends the contacts not yet there (each gets a **Q**), and contacts can
-  be sent as they're logged. **Fetch from QRZ** reads the whole logbook, marking what's there and what's confirmed.
+  be sent as they're logged. **Fetch from QRZ** reads the whole logbook, marking what's there and what's confirmed. The key is on
+  the QRZ Logbook page under **Settings**; it shows as dots once typed or pasted, like the passwords and the Club Log token.
+
+Point at any box, tick or button under **Settings › Integrations** for a tooltip saying what it's for and where to find what it asks
+for.
 
 ## Club Log
 
