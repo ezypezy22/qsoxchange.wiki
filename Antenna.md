@@ -62,3 +62,22 @@ rigctld, FLRig, FlexRadio and TCI, including ones the controller can't follow on
 - **Not while transmitting**: QSOXchange doesn't know when you're on the air, so it could retune while you are. Pause a moment on a
   new frequency before you transmit, or leave following off and use **Tune to the radio**.
 - A frequency outside what the antenna tunes is left alone.
+
+## Helping test a SteppIR
+
+SteppIR control is new and hasn't been tried on many controllers. If you have one, these checks help most. Untick **Follow the
+radio's frequency** to start with, and don't transmit while the elements move.
+
+- [ ] The frequency, band and direction in the window match the controller's display.
+- [ ] Clicking **180°**, **Normal** and **Both ways** (and **¾ wave** on a vertical) moves the elements, and the lit button changes.
+- [ ] **Moving** shows while the elements move, and **Ready** once they stop (not *Moving* all the time, or never).
+- [ ] **Tune to the radio** retunes the antenna to the radio.
+- [ ] **Retract elements** homes them and shows *Not taking frequency changes*; **Tune to the radio** brings them out again.
+- [ ] **Calibrate** homes the elements and sends them back to the frequency.
+- [ ] Pulling the lead shows an error, and it reconnects when it's plugged back in.
+- [ ] With **Follow the radio's frequency** ticked, the antenna retunes after the radio settles more than 25 kHz away, and a
+  retracted antenna stays in until **Tune to the radio**.
+
+Please report what you find on the [issues page](https://github.com/ezypezy22/qsoxchange/issues), with the controller (SDA 100 or
+SDA 2000) and its firmware, your antenna model, the interface version the window shows, and the diagnostics report (**About › Copy
+diagnostics report**).
