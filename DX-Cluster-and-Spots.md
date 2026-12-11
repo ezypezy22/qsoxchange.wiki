@@ -2,8 +2,9 @@
 
 ## Connecting
 
-**Settings › DX cluster** chooses a cluster from a list. The HRD cluster (WA9PIE, `hrd.wa9pie.net:8000`) is the default; **Add my own
-cluster…** adds any other node, and **Remove** takes one off. It logs in with your callsign.
+**Settings › DX cluster** chooses a cluster from a list: the HRD cluster (WA9PIE, `hrd.wa9pie.net:8000`), which is the default, or
+the VK5GR cluster in Australia (`gate.vk5gr.id.au:7300`, from the release after 26.12.22). **Add my own cluster…** adds any other
+node, and **Remove** takes one off. It logs in with your callsign.
 
 If you also use another program on the same cluster, log in to one of them with an SSID such as `VK2YI-1`: a cluster allows one
 connection per login, and the newer one knocks the older one off. QSOXchange says when this happens, and stops reconnecting rather
