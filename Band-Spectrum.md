@@ -13,7 +13,7 @@ From top to bottom:
 - **The band plan bar.** The band's CW, data and phone segments. Click one to zoom into it; click the highlighted one again (it
   reads *whole band ⤢*) to see all of the band.
 - **The trace.** Each spotted call makes a peak at its frequency, labelled with its call. Click a label or its dot to tune the radio
-  there and fill the call in; right-click for more (look the station up, or work it). If there are too many to label, some show
+  there and fill the call in; right-click for more (look the station up, work it, or post it in the chat). If there are too many to label, some show
   only as dots: hover them, or zoom in.
 - **The waterfall** (the bars under the trace). See below.
 - **The scale**, in kHz, with a summary on the right: how many spots are in view, how many you need, and how wide the view is

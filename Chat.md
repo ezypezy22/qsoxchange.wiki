@@ -31,6 +31,9 @@ else can chat as you.
 - **Its own window**: the chat opens in a window of its own when QSOXchange starts (**Pop back in** puts it in the side panels for
   now). Turn that off in **Settings › Chat**. The window opens at 440 × 620; drag it to the size you like, and it opens that size
   next time. *New in the release after 26.12.24.*
+- **Post a spot**: right-click a spot in the [DX cluster](DX-Cluster-and-Spots) or on the [band spectrum](Band-Spectrum) and
+  choose **Post … in chat**. It goes to the **DX** room as `VK9XX 14025.0 Norfolk Island · CW up 2 (VK2YI 07:12Z)`, and the chat
+  opens that room. *New in the release after 26.12.24.*
 - Hiding the Chat panel keeps you connected and online, but quiet: no notifications while it's hidden.
 
 The chat panel is in the **Advanced** view, and can be popped out.
