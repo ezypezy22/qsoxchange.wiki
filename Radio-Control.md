@@ -1,7 +1,7 @@
 # Radio control
 
 With a radio connected, the entry line's band, mode and frequency follow the radio, clicking a spot tunes it, and the keyer can key
-it. Choose **Radio…** in the title bar, pick how to connect, and **Connect**. The connection is remembered and made again when
+it. Choose **Settings ▾ › Radio…** in the title bar, pick how to connect, and **Connect**. The connection is remembered and made again when
 QSOXchange starts.
 
 ## Ways to connect
@@ -20,6 +20,8 @@ QSOXchange starts.
 - If the radio doesn't answer, set the **baud rate** to match the radio's CAT or CI-V USB setting.
 - **Other…** in the port list takes a port name by hand (`/dev/ttyUSB0`, `COM3`).
 - **Extra rigctld options** passes settings to Hamlib, e.g. `--set-conf=civaddr=0xA2` for an Icom on a non-default address.
+- **Share the radio with WSJT-X / JTDX** lets them use the radio through QSOXchange: see
+  [Sharing the radio](WSJT-X-and-JTDX#sharing-the-radio-no-omnirig).
 - `rigctld` comes with the Windows installer. On macOS, `brew install hamlib`. On Linux the packages install it (or
   `sudo apt install libhamlib-utils`), and your user must be in the `dialout` group.
 

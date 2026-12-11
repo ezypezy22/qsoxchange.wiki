@@ -26,6 +26,11 @@ else can chat as you.
 - **Ping**: when you're in another program, a message from someone else plays a short, quiet two-note ping (once for a burst of
   messages). Turn it off, or hear it with **Test**, in **Settings › Chat**. If it stays silent, click anywhere in QSOXchange once
   after starting it: some systems hold back sound until the window has been used. *New in the release after 26.12.23.*
+- **Emoji**: the 🙂 button beside **Send** opens a picker; click one to put it in your message. Typed `:)`, `:D`, `;)`, `:(`, `:P`,
+  `:O`, `:/` and `<3` show as emoji too. *New in the release after 26.12.24.*
+- **Its own window**: the chat opens in a window of its own when QSOXchange starts (**Pop back in** puts it in the side panels for
+  now). Turn that off in **Settings › Chat**. The window opens at 440 × 620; drag it to the size you like, and it opens that size
+  next time. *New in the release after 26.12.24.*
 - Hiding the Chat panel keeps you connected and online, but quiet: no notifications while it's hidden.
 
 The chat panel is in the **Advanced** view, and can be popped out.

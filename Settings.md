@@ -1,6 +1,6 @@
 # Settings
 
-**Settings** in the title bar has a tab for each part. The station details from the [setup guide](Getting-Started#the-setup-guide)
+**Settings ▾ › Settings…** in the title bar has a tab for each part. The station details from the [setup guide](Getting-Started#the-setup-guide)
 are kept here too; **About › Run the setup guide…** goes through it again.
 
 | Tab | What's there |
@@ -22,7 +22,7 @@ when missing.
 
 ## Elsewhere
 
-- **Radio…**, **Rotator…**, **Antenna…** and **Keyer…** in the title bar: see [Radio control](Radio-Control), [Rotator](Rotator), [Antenna](Antenna) and [Keyer](Keyer).
+- **Settings ▾ › Radio…**, **Rotator…** and **Antenna…**, and **Keyer…** in the title bar: see [Radio control](Radio-Control), [Rotator](Rotator), [Antenna](Antenna) and [Keyer](Keyer).
 - **About**: version and licence, updates, **Open my database when QSOXchange starts**, **Reset panel layout**, **Run the setup
   guide…** and **Copy diagnostics report**.
 

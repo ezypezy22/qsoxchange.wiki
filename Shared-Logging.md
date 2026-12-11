@@ -5,20 +5,20 @@ the others **join** it over the network.
 
 ## On the host
 
-1. Open the log, then **Share ▾ › Share log…**.
+1. Open the log, then **Log ▾ › Share this log…** (up to 26.12.24, **Share ▾ › Share log…**).
 2. Choose a **passphrase** of at least 8 characters and press **Start sharing**.
 3. It shows the address the others type, such as `192.168.1.20:7373`. If your firewall asks whether to let QSOXchange accept
    connections, say yes.
 
-The button reads **Sharing (2)** once others have joined. To stop, open it again and press **Stop sharing**.
+The **Log** button reads **Log · sharing (2)** once others have joined. To stop, open it again and press **Stop sharing**.
 
 ## On each other computer
 
-1. **Share ▾ › Join shared log…**
+1. **Log ▾ › Join shared log…** (up to 26.12.24, under **Share ▾**)
 2. Type the host's address, the passphrase, and **your own callsign** (it goes on each contact you make).
 
 You then see the host's log, and logging, editing, deleting, the QTC window and the dupe checks all work on it. Every computer sees
-the others' contacts as they're made. To stop, choose **Leave the shared log**.
+the others' contacts as they're made. To stop, choose **Log ▾ › Leave the shared log**.
 
 ## Who does what
 

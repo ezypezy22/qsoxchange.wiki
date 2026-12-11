@@ -1,10 +1,10 @@
 # Antenna
 
-> **New in the release after 26.12.23.** If you don't see **Antenna…** in the title bar, update QSOXchange. It hasn't been tried
+> **New in 26.12.24.** If you don't see **Antenna…** (under **Settings ▾**, or in 26.12.24 on the title bar), update QSOXchange. It hasn't been tried
 > on many controllers yet: if something looks wrong, say so on the [issues page](https://github.com/ezypezy22/qsoxchange/issues).
 
-**Antenna…** in the title bar controls an **UltraBeam** antenna through its **RCU-06** controller. In a narrow window it's under
-**More ▾**.
+**Settings ▾ › Antenna…** in the title bar controls an **UltraBeam** antenna through its **RCU-06** controller. In a narrow window, Settings is
+under **More ▾**.
 
 ## Connecting
 

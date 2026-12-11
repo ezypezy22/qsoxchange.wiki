@@ -2,7 +2,7 @@
 
 ## Connecting
 
-**Rotator…** in the title bar connects to:
+**Settings ▾ › Rotator…** in the title bar connects to:
 
 - **A controller on a USB or serial port (Hamlib)**: QSOXchange runs Hamlib's `rotctld` (included in the Windows installer). Choose
   **Other…** to enter a network address and port, such as `10.43.10.235:10010`, for a controller on a serial server (a Lantronix

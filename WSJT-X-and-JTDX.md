@@ -27,6 +27,22 @@ TCP/IP** if you want TCP. In QSOXchange, tick **Also hear its logged-contact ADI
 
 A contact that arrives both ways at once is logged once.
 
+## Sharing the radio (no OmniRig)
+
+Only one program can open the radio's port. With the radio connected to QSOXchange through **Hamlib**, QSOXchange can share it,
+so WSJT-X or JTDX tune and key the radio through QSOXchange: no OmniRig, and QSOXchange keeps following the radio, tuning it from
+spots and bands. *New in 26.12.24.*
+
+1. Close OmniRig and anything else using the radio's port.
+2. In QSOXchange, **Settings ▾ › Radio…** (in 26.12.24, **Radio…** on the title bar): **Radio on a USB or serial port (Hamlib)**,
+   your model, port and baud rate. Tick **Share the radio with WSJT-X / JTDX** (port **4532**, Hamlib's usual), and **Connect**.
+3. In WSJT-X or JTDX, **Settings › Radio**: Rig **Hamlib NET rigctl**, Network Server `127.0.0.1:4532`, PTT Method **CAT**. **Test
+   CAT** turns green, and **Test PTT** keys the radio.
+
+Start QSOXchange and let it connect to the radio **before** WSJT-X or JTDX; started first, they report a rig error until it has.
+Only programs on the same computer can connect. If another program already has the port, Radio… says so: close it, or choose
+another port in both.
+
 ## The WSJT-X light
 
 Beside the clock in the title bar:
