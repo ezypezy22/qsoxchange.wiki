@@ -6,7 +6,7 @@ are kept here too; **About › Run the setup guide…** goes through it again.
 | Tab | What's there |
 | --- | --- |
 | **Log setup** | The open log's setup: contest, start, callsign, category, what you send. See [Contests](Contests). |
-| **Integrations** | **QRZ.com** (lookups and the QRZ Logbook), **Club Log** and **LoTW**. See [Online logbooks and confirmations](Online-Logbooks-and-Confirmations). |
+| **Integrations** | **QRZ.com** (lookups and the QRZ Logbook), **Club Log**, **LoTW** and **eQSL**. See [Online logbooks and confirmations](Online-Logbooks-and-Confirmations). |
 | **Confirmations** | Fetching confirmations by itself, and reading them from an ADIF file. |
 | **DX cluster** | The cluster and login, spot filters (bands, modes, time), your own-spot alert and **Test the alert**, the Reverse Beacon Network and PSK Reporter. See [DX cluster and spots](DX-Cluster-and-Spots). |
 | **Chat** | The chat server, turning chat and its notifications on and off. See [Chat](Chat). |

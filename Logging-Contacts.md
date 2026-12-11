@@ -71,13 +71,14 @@ Closing QSOXchange with a call still on the entry line asks first: go back and l
 
 ### Columns
 
-General log: UTC, Call, Freq, Mode, Sent, Rcvd, Prefix, Country, Name, then Comment if shown, and the **LoTW·CL·QRZ** badges:
+General log: UTC, Call, Freq, Mode, Sent, Rcvd, Prefix, Country, Name, then Comment if shown, and the **LoTW·CL·QRZ·eQSL** badges:
 
 | Badge | Outlined | Filled blue |
 | --- | --- | --- |
 | **L** | uploaded to LoTW | confirmed by LoTW |
 | **C** | sent to Club Log | confirmed by QSL card or LoTW |
 | **Q** | in your QRZ Logbook | confirmed on QRZ |
+| **E** | sent to eQSL | confirmed by eQSL (underlined: the sender is Authenticity Guaranteed) |
 
 In a contest, each contact that's a dupe on its band and mode shows a ⏱ countdown until it can be worked again, where the
 contest's rules allow re-working. While sharing a log, an **Op** column shows who made each contact.

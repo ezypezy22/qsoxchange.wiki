@@ -1,6 +1,6 @@
 # Online logbooks and confirmations
 
-QSOXchange works with **QRZ.com**, **Club Log** and **LoTW**. Set each up under **Settings › Integrations**. Contacts are matched by
+QSOXchange works with **QRZ.com**, **Club Log**, **LoTW** and **eQSL**. Set each up under **Settings › Integrations**. Contacts are matched by
 call, band, mode (Phone, CW or Data) and time; a confirmation never adds a contact to your log.
 
 ## QRZ.com
@@ -30,9 +30,25 @@ You need **TQSL** installed, with your certificate and a **Station Location**.
 - **Fetch confirmations** asks only for confirmations since the last fetch; **Fetch all** asks for every one again. A first fetch
   for a large log can take LoTW several minutes to prepare.
 
+## eQSL
+
+> **New in the release after 26.12.22.**
+
+Enter your eQSL.cc **username** and **password**, and **Test login**. If your eQSL account has more than one QTH (location), also
+enter the **QTH nickname** of the one this log is from.
+
+- **Upload new contacts** sends the contacts without an **E**, 250 at a time, and marks the ones eQSL took or already had. It says
+  which it turned down and why; those aren't marked. Contacts can also be sent as they're logged.
+- **Fetch confirmations** reads your eQSL inbox (the eQSLs others have sent you) since the last fetch, and marks the matching
+  contacts confirmed by eQSL. Where the sender is **Authenticity Guaranteed (AG)**, that's noted too. **Fetch all** reads the
+  whole inbox again.
+
+eQSL confirmations **don't count as confirmed for DXCC**, WAS or VUCC, as the ARRL doesn't accept them; they're reported separately
+("12 newly confirmed by eQSL (3 AG)"). In [Awards](Awards), tick eQSL for an award that takes them.
+
 ## Fetching confirmations
 
-**Fetch confirmations**, beside the log's dates, fetches from LoTW, Club Log and the QRZ Logbook one after another. A line for each
+**Fetch confirmations**, beside the log's dates, fetches from LoTW, Club Log, the QRZ Logbook and eQSL one after another. A line for each
 shows what it's doing and what it found; any that isn't set up is skipped.
 
 QSOXchange also **fetches by itself**: soon after a general log opens (if it hasn't been fetched in the last half hour) and every
@@ -42,7 +58,7 @@ You can also read confirmations from an ADIF file, such as LoTW's `lotwreport.ad
 
 ## Uploading from the log
 
-Right-click a contact, or a selection, for **Upload to QRZ Logbook**, **Upload to Club Log** and **Upload to LoTW**. These send the
+Right-click a contact, or a selection, for **Upload to QRZ Logbook**, **Upload to Club Log**, **Upload to LoTW** and **Upload to eQSL**. These send the
 chosen contacts even if they're already marked sent. A note beside the search box shows progress.
 
 ## The badges
@@ -52,5 +68,6 @@ chosen contacts even if they're already marked sent. A note beside the search bo
 | **L** | uploaded to LoTW | confirmed by LoTW |
 | **C** | sent to Club Log | confirmed by QSL card or LoTW |
 | **Q** | in your QRZ Logbook | confirmed on QRZ |
+| **E** | sent to eQSL | confirmed by eQSL (underlined: the sender is Authenticity Guaranteed) |
 
-ADIF exports carry the upload status (`CLUBLOG_QSO_UPLOAD_STATUS`, `QRZCOM_QSO_UPLOAD_STATUS` and the LoTW fields).
+ADIF exports carry the upload status (`CLUBLOG_QSO_UPLOAD_STATUS`, `QRZCOM_QSO_UPLOAD_STATUS`, and the LoTW and eQSL fields).

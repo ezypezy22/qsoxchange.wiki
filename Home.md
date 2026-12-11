@@ -20,7 +20,7 @@ This wiki explains how to use it. For what changed in each version, see the
 - [DX cluster and spots](DX-Cluster-and-Spots): spots, filters, spotting, the SPOTTED alert, DXpeditions
 - [Band spectrum](Band-Spectrum): the spectrum and its waterfall
 - [World map](World-Map): spots, contacts, DXCC, aurora, who hears you
-- [Online logbooks and confirmations](Online-Logbooks-and-Confirmations): QRZ.com, Club Log, LoTW
+- [Online logbooks and confirmations](Online-Logbooks-and-Confirmations): QRZ.com, Club Log, LoTW, eQSL
 - [Conditions and DXpeditions](Conditions-and-DXpeditions)
 
 ## Contesting

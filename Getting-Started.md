@@ -6,7 +6,7 @@ A new install opens a short guide. It asks for:
 
 1. **Your station:** callsign, grid locator, name, email and address. These fill in new logs and Cabrillo headers, and your grid
    is used for beam headings, distances and the gray line.
-2. **Online logbooks:** QRZ.com, Club Log and LoTW (see [Online logbooks and confirmations](Online-Logbooks-and-Confirmations)).
+2. **Online logbooks:** QRZ.com, Club Log, LoTW and eQSL (see [Online logbooks and confirmations](Online-Logbooks-and-Confirmations)).
 3. **The DX cluster** (see [DX cluster and spots](DX-Cluster-and-Spots)).
 4. **Chat** (see [Chat](Chat)).
 5. **Backups and updates.**
