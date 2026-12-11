@@ -32,6 +32,8 @@ or the Honor Roll's 331, gets a bigger show. Click to dismiss.
 
 ## Award progress
 
+For every award in one place (CQ WAZ, WAC, CQ WPX, WAS, IOTA, the DX Marathon and VUCC as well), see [Awards](Awards).
+
 **Award progress** on the DXCC tile shows every current DXCC entity against your log, in **Mixed**, **Phone**, **CW** and **Data**:
 
 - confirmed and worked counts;

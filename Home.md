@@ -15,7 +15,8 @@ This wiki explains how to use it. For what changed in each version, see the
 
 ## Everyday operating and DX
 
-- [General logging and DXCC](General-Logging-and-DXCC): countries, awards, "new ones", year in review
+- [General logging and DXCC](General-Logging-and-DXCC): countries, "new ones", year in review
+- [Awards](Awards): DXCC, CQ WAZ, WAC, CQ WPX, WAS, IOTA, DX Marathon and VUCC, and what to claim
 - [DX cluster and spots](DX-Cluster-and-Spots): spots, filters, spotting, the SPOTTED alert, DXpeditions
 - [Band spectrum](Band-Spectrum): the spectrum and its waterfall
 - [World map](World-Map): spots, contacts, DXCC, aurora, who hears you

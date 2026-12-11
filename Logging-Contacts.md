@@ -64,7 +64,7 @@ Closing QSOXchange with a call still on the entry line asks first: go back and l
 - **Select**: click a contact. Arrow keys, Page Up/Down, Home and End move. **Ctrl/⌘-click** adds or removes one, **Shift-click**
   selects a run, **Shift+arrows** extend it, **Ctrl/⌘+A** selects all. **Esc** or **Clear** drops the selection.
 - **Edit**: double-click a contact, press **Enter** on it, or right-click › **Edit**. The edit window has **Look up on QRZ** to fill
-  a blank name, QTH and grid.
+  a blank name, QTH, grid and state. General logs also have **State** and **IOTA** boxes, for the [awards](Awards#state-and-iota).
 - **Delete**: the **Delete** key, or right-click › **Delete**. It asks for a second click. Deleted contacts stay hidden in the
   database, so they can be recovered.
 - **Right-click** a contact for more: spot it on the cluster, turn the rotator to it, and upload it to QRZ, Club Log or LoTW.

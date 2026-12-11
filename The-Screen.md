@@ -6,8 +6,9 @@ QSOXchange's window has no frame: the header is its title bar. Drag it to move t
 
 - **Log ▾**: new, open and import logs, open or make a database, export, and in a contest its Cabrillo, score sheet and QTCs.
 - **Share ▾**: share the open log or join one (see [Shared logging](Shared-Logging)).
-- **The view switch**: Minimal, Standard or Advanced (below).
-- **Settings**, **Radio…**, **Rotator…**, **Keyer…**, **Mission control** and **About**.
+- **View ▾**: Minimal, Standard or Advanced (below), and **Reset panel layout**. (Before the release after 26.12.22, three Min, Std
+  and Adv buttons.)
+- **Settings**, **Radio…**, **Rotator…**, **Keyer…**, **About**, **Awards** (see [Awards](Awards)) and **Mission control**.
 - **The DXpedition ticker and messages.**
 - **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
   exports always use UTC.
@@ -18,7 +19,7 @@ In a narrow window, buttons that don't fit go into a **More ▾** menu.
 
 ## Three views
 
-The switch in the title bar chooses how much is on screen. Each view remembers which panels you've hidden or shown in it.
+**View ▾** in the title bar chooses how much is on screen. Each view remembers which panels you've hidden or shown in it.
 
 | View | What's on screen |
 | --- | --- |
@@ -42,7 +43,7 @@ chat, map, conditions, scores, Worked before and the rest.
 - **Pop out**: many panels can be opened in their own window, for a second screen. **Pop back in** (or closing the window) puts the
   panel back.
 - **Widen the side column** by dragging its edge. Log columns can be resized by dragging their header edges (double-click resets).
-- **About › Reset panel layout** puts the view you're in back to how it started.
+- **View ▾ › Reset panel layout** (or **About › Reset panel layout**) puts the view you're in back to how it started.
 
 ## Mission control
 
