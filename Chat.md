@@ -1,6 +1,7 @@
 # Chat
 
-Talk with other stations running QSOXchange, in four rooms: **General**, **DX**, **HF** and **VHF/UHF**, with who's online.
+Talk with other stations running QSOXchange, in four rooms (**General**, **DX**, **HF** and **VHF/UHF**) and rooms stations make,
+privately with one station, and see who's online and whether they're around.
 
 ## Turning it on
 
@@ -34,14 +35,32 @@ else can chat as you.
 - **Post a spot**: right-click a spot in the [DX cluster](DX-Cluster-and-Spots) or on the [band spectrum](Band-Spectrum) and
   choose **Post … in chat**. It goes to the **DX** room as `VK9XX 14025.0 Norfolk Island · CW up 2 (VK2YI 07:12Z)`, and the chat
   opens that room. *New in 26.12.25.*
+- **Who's online**: click the **N online** count to show or hide a column of who's online, each with a dot: **green** online,
+  **amber** away, **red** busy. It shows by itself in the chat's own window. *New in the release after 26.12.26.*
+- **Your status**: choose **Online**, **Away** or **Busy** beside the count. You go Away by yourself after ten minutes away from
+  QSOXchange, and back to Online when you return. *New in the release after 26.12.26.*
+- **Private messages**: click someone in the online column for a private conversation, in its own **✉** tab. Only the two of you
+  see it, and the chat server doesn't keep it on disk. Someone on an older QSOXchange can't take one yet: the chat says so.
+  *New in the release after 26.12.26.*
+- **Rooms of your own**: **+ Room** makes a room, **open** to everyone or **locked** to the stations you invite (🔒). In your room,
+  the bar above the messages has **Lock** or **Unlock**, **Invite** (from who's online), a ✕ on each member to take them out, and
+  **Delete** (click twice). A member of someone else's locked room can **Leave**. You can have 3 rooms at a time.
+  *New in the release after 26.12.26.*
 - Hiding the Chat panel keeps you connected and online, but quiet: no notifications while it's hidden.
+
+Private messages, rooms of your own and statuses need the chat server to be up to date as well as QSOXchange. With an older
+server, the chat works as before without them.
 
 The chat panel is in the **Advanced** view, and can be popped out.
 
 ## For server operators
 
 The operators of a server (listed in `QSOX_CHAT_ADMINS` on it) get a **Callsigns** button in the chat: who's waiting, approved and
-blocked, with **Approve**, **Remove** and **Block**. It shows a count and pulses when someone is waiting.
+blocked, with **Approve**, **Remove** and **Block**. It shows a count and pulses when someone is waiting. Operators can also lock,
+change and delete any station's room.
+
+Stations' rooms are kept in `rooms.json` in the server's data folder. Locked rooms' messages are saved in `history.json` with the
+rest, so the operator can read them; private messages are never written to disk.
 
 To run your own server, see
 [chat-server/README.md](https://github.com/ezypezy22/qsoxchange/blob/main/chat-server/README.md).
