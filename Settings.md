@@ -5,6 +5,7 @@ are kept here too; **About › Run the setup guide…** goes through it again.
 
 | Tab | What's there |
 | --- | --- |
+| **Radio**, **Rotator**, **Antenna** | The radio, rotator and motorised antenna, each with its own **Connect** (Settings stays open). See [Radio control](Radio-Control), [Rotator](Rotator) and [Antenna](Antenna). Before 26.12.27, separate windows. |
 | **Log setup** | The open log's setup: contest, start, callsign, category, what you send. See [Contests](Contests). |
 | **Integrations** | **QRZ.com** (lookups and the QRZ Logbook), **Club Log**, **LoTW**, **eQSL**, and **ParksnPeaks** (for spotting yourself on a VKFF activation). See [Online logbooks and confirmations](Online-Logbooks-and-Confirmations) and [Park activations](Park-Activations). |
 | **Confirmations** | Fetching confirmations by itself, and reading them from an ADIF file. |
@@ -22,7 +23,7 @@ when missing.
 
 ## Elsewhere
 
-- **Settings ▾ › Radio…**, **Rotator…** and **Antenna…**, and **Keyer…** in the title bar: see [Radio control](Radio-Control), [Rotator](Rotator), [Antenna](Antenna) and [Keyer](Keyer).
+- **Settings ▾ › Radio…**, **Rotator…** and **Antenna…** go straight to those tabs; **Keyer…** in the title bar: see [Keyer](Keyer).
 - **About**: version and licence, updates, **Open my database when QSOXchange starts**, **Reset panel layout**, **Run the setup
   guide…** and **Copy diagnostics report**.
 

@@ -4,7 +4,7 @@
 > 26.12.24 on the title bar), update QSOXchange. It hasn't been tried on many controllers yet: if something looks wrong, say so
 > on the [issues page](https://github.com/ezypezy22/qsoxchange/issues).
 
-**Settings ▾ › Antenna…** in the title bar controls a motorised antenna through its controller:
+**Settings ▾ › Antenna…** in the title bar (the **Antenna** tab of Settings) controls a motorised antenna through its controller:
 
 - an **UltraBeam**, through its **RCU-06** controller;
 - a **SteppIR**, through its **SDA 100** or **SDA 2000** controller.

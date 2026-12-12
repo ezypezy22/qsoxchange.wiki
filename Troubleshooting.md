@@ -4,7 +4,8 @@
 
 **About › Copy diagnostics report** (or **Save as a file…**) gathers what's needed to help you: the version and system, the database
 and log, the state of every connection (radio, rotator, WSJT-X, DX cluster, RBN, PSK Reporter), the connection log, QSOXchange's
-recent messages and any crash, and your settings **with every password, key and token left out**.
+recent messages and any crash (with how long start-up took, `start-up: ready after … ms`, for a slow start), and your settings
+**with every password, key and token left out**.
 
 Paste it into a [new issue](https://github.com/ezypezy22/qsoxchange/issues/new) with what you were doing and what you saw.
 

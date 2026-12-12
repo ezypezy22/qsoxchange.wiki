@@ -2,15 +2,15 @@
 
 ## The title bar
 
-QSOXchange's window has no frame: the header is its title bar. Drag it to move the window and double-click it to maximise. Along it:
+QSOXchange's window has no frame: the header is its title bar. Drag it anywhere that isn't a button, box, the clock or the colour slider to move the window, and double-click it there to maximise. Along it:
 
 - **Log ▾**: new, open and import logs, open or make a database, export, and in a contest its Cabrillo, score sheet and QTCs. At the
   bottom, share the open log or join one (see [Shared logging](Shared-Logging)); while it's shared the button says so, as
   **Log · sharing (2) ▾**. (Up to 26.12.24, a separate **Share ▾** button.)
 - **View ▾**: Minimal, Standard or Advanced (below), and POTA for a [park log](Park-Activations), and **Reset panel layout**. (Before 26.12.23, three Min, Std
   and Adv buttons.)
-- **Settings ▾**: **Settings…**, then **Radio…**, **Rotator…** and **Antenna…** (see [Antenna](Antenna)). (Up to 26.12.24, separate
-  buttons.)
+- **Settings ▾**: **Settings…**, then **Radio…**, **Rotator…** and **Antenna…**, which open those tabs of Settings (see
+  [Settings](Settings)). (Up to 26.12.24, separate buttons; up to 26.12.26, separate windows.)
 - **Keyer…**, **About**, **Awards** (see [Awards](Awards)) and **Mission control**.
 - **The DXpedition ticker and messages.**
 - **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
