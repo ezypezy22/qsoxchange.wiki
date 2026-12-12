@@ -23,8 +23,8 @@ when missing.
 
 ## Elsewhere
 
-- **Keyer…** in the title bar: see [Keyer](Keyer).
-- **About**: version and licence, updates, **Open my database when QSOXchange starts**, **Reset panel layout**, **Run the setup
+- **Keyer** is a tab of Settings: see [Keyer](Keyer).
+- **More ▾ › About QSOXchange**: version and licence, updates, **Open my database when QSOXchange starts**, **Reset panel layout**, **Run the setup
   guide…** and **Copy diagnostics report**.
 
 ## Where settings are kept

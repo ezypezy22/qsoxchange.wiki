@@ -1,7 +1,8 @@
 # Keyer
 
-F1–F12 send messages, as in N1MM+: recorded voice on phone, typed Morse on CW. Set it up under **Keyer…** in the title bar, on its
-**Voice** and **CW** tabs. Right-clicking an F-key opens the settings.
+F1–F12 send messages, as in N1MM+: recorded voice on phone, typed Morse on CW. Set it up on the **Keyer** tab of **Settings…**,
+with its **Voice** and **CW** parts, and **Save keyer**. Right-clicking an F-key opens it. (Up to 26.12.29, **Keyer…** in the title
+bar.)
 
 ## Run and Search & Pounce
 
@@ -15,7 +16,7 @@ There are two sets of twelve messages: **Run** (for calling CQ) and **S&P** (for
 ## CQ repeat
 
 **Alt+R** turns CQ repeat on (or off): F1 (CQ) goes out again and again, with a pause between, until you type a call or press
-**Esc**. **Ctrl+R** (⌘R) jumps to the pause box beside CQ repeat; it's also under Keyer….
+**Esc**. **Ctrl+R** (⌘R) jumps to the pause box beside CQ repeat; it's also on the Keyer tab.
 
 **Esc** stops any message at once and stops transmitting. A second Esc clears the entry line.
 
@@ -23,7 +24,7 @@ There are two sets of twelve messages: **Run** (for calling CQ) and **S&P** (for
 
 Messages are `.wav` files played to the radio's sound input.
 
-1. Under **Keyer… › Voice**, choose the **sound output** (to the radio) and **input** (your microphone).
+1. On the **Keyer** tab, under **Voice**, choose the **sound output** (to the radio) and **input** (your microphone).
 2. Tick **Key the radio (PTT) through its connection** to have QSOXchange key the radio, with a **PTT delay** before the audio
    starts. Without it, the radio's VOX must key it.
 3. For each key: give it a label, then **● Record** from the microphone, or **File…** to use an existing `.wav`. **▶ Play** tries it
@@ -53,7 +54,16 @@ Set the **speed** (wpm); **PgUp** and **PgDn** change it by 2 wpm while operatin
 | `#` | the serial number |
 | `{EXCH}` | the exchange you send, as the entry line's Sent box shows it (599 goes out as `5NN`) |
 
-**▶ Send** tries a message, with `DX1CALL` and `001` filled in.
+**▶ Send** tries a message, with `DX1CALL` and `009` filled in.
+
+### Leading zeros and cut numbers
+
+*New in 26.12.30.* As in N1MM+, the serial number (in `#` and in `{EXCH}`) can go out shorter:
+
+- **Leading zeros**: sent as **T** (009 is `TT9`; the setting to start with), **O** (`OO9`), **0** (`009`), or **left out** (`9`).
+- **Cut numbers** for its other digits: **none**, **0 and 9** (`T` and `N`), or **all** (1 `A`, 5 `E`, 7 `G`, 8 `D`, 9 `N`, 0 `T`).
+
+Only the serial number is cut: a zone or anything else in the exchange goes as it is, and 599 is always `5NN`.
 
 ## Keys
 

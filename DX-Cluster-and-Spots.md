@@ -14,6 +14,9 @@ than knocking the other program off in turn.
 
 ## The DX cluster tile
 
+The tile is in general logs and, from 26.12.30, contest logs too, for search and pounce: click a spot to fill in its call and go to
+its frequency.
+
 In a general log, the tile shows spots of countries you've **never worked**, or, if you choose, also countries **new on the spotted
 band**, only DXpeditions, or **All spots** (every spot, with new countries marked **ATNO**, new bands marked with the band, and
 DXpeditions highlighted; *new in 26.12.26*), from the last 10 minutes to 2 hours.

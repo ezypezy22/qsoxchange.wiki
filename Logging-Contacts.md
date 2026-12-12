@@ -14,7 +14,9 @@
 
 ### The fields
 
-- **Contest:** Call → RST sent → RST received → serial, number and locator (whatever the contest's exchange is).
+- **Contest:** Call → RST sent → RST received → serial, number and locator (whatever the contest's exchange is). **Space** skips the
+  reports, which already hold 59 or 599, and goes from the call straight to what's received, as in N1MM+; **Tab** stops at them
+  (26.12.30 on). In FT8 and other modes without a usual report, Space stops at them too.
 - **General log:** Call → RST sent → RST received → Name → Comment.
 
 Tab does the same as Space, and also works in Name and Comment (where Space types a space). Tab stops on the **Log** button after

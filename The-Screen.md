@@ -11,14 +11,18 @@ QSOXchange's window has no frame: the header is its title bar. Drag it anywhere 
   and Adv buttons.)
 - **Settings…**: everything that's set, the radio, rotator and antenna included, each on its own tab (see [Settings](Settings)).
   (Up to 26.12.26, a Settings ▾ menu with Radio…, Rotator… and Antenna… windows.)
-- **Keyer…**, **About**, **Awards** (see [Awards](Awards)) and **Mission control**.
+- **Awards** (see [Awards](Awards)) and **Mission control**, then **View ▾**.
+- **More ▾**: **About QSOXchange**, and whatever doesn't fit in a narrow window. (Up to 26.12.29, **Keyer…** and **About** were
+  buttons of their own; the keyer is now a tab of Settings.)
 - **The DXpedition ticker and messages.**
 - **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
   exports always use UTC.
 - **The accent colour slider**: drag it to recolour the whole interface; double-click it to go back to amber.
 - **The sun/moon icon**: dark or light appearance.
 
-In a narrow window, buttons that don't fit go into a **More ▾** menu.
+In a narrow window, buttons that don't fit go into **More ▾**.
+
+Windows such as Settings move: drag them by their title, and double-click the title to centre them again.
 
 ## Three views
 

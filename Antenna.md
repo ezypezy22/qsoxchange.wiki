@@ -59,8 +59,12 @@ still while you tune across a band. It works with any radio QSOXchange controls 
 rigctld, FLRig, FlexRadio and TCI, including ones the controller can't follow on its own.
 
 - **Only one should drive it**: if the controller also follows the radio over its own radio lead, turn one of the two off.
-- **Not while transmitting**: QSOXchange doesn't know when you're on the air, so it could retune while you are. Pause a moment on a
-  new frequency before you transmit, or leave following off and use **Tune to the radio**.
+- **Not while the keyer sends**: it waits while QSOXchange is sending a CW or voice message. It doesn't know when you transmit any
+  other way (the microphone, WSJT-X), so it could retune then: pause a moment on a new frequency before you transmit, or leave
+  following off and use **Tune to the radio**.
+- **Retracted stays in**: after **Retract elements**, following pauses until you tune the antenna, turn it or calibrate (from
+  26.12.30; before, an UltraBeam went straight back out).
+- **A tune the controller doesn't take** is tried again, up to three times, then left until the radio moves.
 - A frequency outside what the antenna tunes is left alone.
 
 ## Helping test a SteppIR

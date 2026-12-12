@@ -1,7 +1,7 @@
 # Band spectrum
 
 A picture of the band you're on, built from DX cluster spots: where the stations are, which ones you need, and how long
-each has been there. It's in the **Advanced** view, above the entry line.
+each has been there. It's in the **Advanced** view, above the entry line, in general and contest logs (contest logs from 26.12.30).
 
 **It isn't your radio's panadapter.** The trace and waterfall are drawn from cluster spots, not from received signal: a peak means
 someone spotted a station there in the last 30 minutes, not that you can hear it. The noise between the peaks is for the look only.
