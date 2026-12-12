@@ -20,6 +20,10 @@ There are two sets of twelve messages: **Run** (for calling CQ) and **S&P** (for
 
 **Esc** stops any message at once and stops transmitting. A second Esc clears the entry line.
 
+**CW messages queue** (from 26.12.30), as in N1MM+: press F5 and then F2 straight away, and all of F5 goes out, then F2. Esc stops
+the one going out and drops any waiting. Pressing any F-key but F1 ends CQ repeat: the CQ going out finishes, and your message
+follows it.
+
 ## Voice (phone)
 
 Messages are `.wav` files played to the radio's sound input.
