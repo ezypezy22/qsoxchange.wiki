@@ -17,7 +17,8 @@ QSOXchange copies the whole database into a **Backups** folder beside it (or a f
 
 - when it's opened,
 - every hour while it's open,
-- when QSOXchange closes,
+- when QSOXchange closes (its windows go at once, and the copy finishes out of sight: with a big log, QSOXchange can still be
+  running for a few seconds),
 
 each time only if it has changed. The newest **20** are kept.
 

@@ -18,6 +18,9 @@ contest**: they change from year to year. Contests whose rules or scoring you wa
 
 The worldwide and ARRL contests need the country file (it downloads by itself).
 
+In the **ARRL 10 Meter** contest anyone works anyone, two DX stations included (from 26.12.29; before, a DX-to-DX contact was
+marked invalid).
+
 ## Setting up a contest log
 
 **Log ▾ › New log…**, pick the contest, then fill in:

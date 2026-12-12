@@ -48,9 +48,9 @@ chat, map, conditions, scores, Worked before and the rest.
 - **Fill the column**: double-click a panel's title. Double-click again to open it in a window of its own. **⤡ Back** (or Esc)
   returns it.
 - **Pop out**: many panels can be opened in their own window, for a second screen. **Pop back in** (or closing the window) puts the
-  panel back.
+  panel back. Closing QSOXchange closes them all with it, at once (from 26.12.30).
 - **Widen the side column** by dragging its edge. Log columns can be resized by dragging their header edges (double-click resets).
-- **View ▾ › Reset panel layout** (or **About › Reset panel layout**) puts the view you're in back to how it started.
+- **View ▾ › Reset panel layout** (or **About QSOXchange › Reset panel layout**, in More ▾) puts the view you're in back to how it started.
 
 ## Mission control
 

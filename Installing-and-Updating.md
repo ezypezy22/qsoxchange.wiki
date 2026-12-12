@@ -23,7 +23,7 @@ FLRig, TCI and FlexRadio don't need Hamlib. See [Radio control](Radio-Control).
 ## Updates
 
 QSOXchange looks for a new version a few seconds after it starts. When there is one, an **Update** button appears in the title
-bar: click it and QSOXchange downloads the update, installs it and restarts. **About** has **Check for updates**, and a switch to
+bar: click it and QSOXchange downloads the update, installs it and restarts. **More ▾ › About QSOXchange** has **Check for updates**, and a switch to
 stop it looking by itself. About also shows what's new in the update.
 
 ## Uninstalling

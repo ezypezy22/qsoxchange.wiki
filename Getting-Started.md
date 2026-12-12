@@ -12,7 +12,7 @@ A new install opens a short guide. It asks for:
 5. **Backups and updates.**
 6. An offer to set up your **radio** (see [Radio control](Radio-Control)).
 
-Skip any step, or the whole guide. Everything can be changed later in **Settings**, and **About › Run the setup guide…** goes
+Skip any step, or the whole guide. Everything can be changed later in **Settings**, and **More ▾ › About QSOXchange › Run the setup guide…** goes
 through it again.
 
 ## Your database and logs
@@ -24,7 +24,7 @@ All your logs live in **one database file**, as in N1MM+. By default it's `Docum
 - Deleted contacts and deleted logs stay in the file, hidden, so a mistaken delete can be recovered.
 
 On start, QSOXchange opens the database and log you used last (on macOS it asks first, because macOS asks before an app opens
-Documents). You can turn that off in About or on the start screen.
+Documents). You can turn that off in **More ▾ › About QSOXchange** or on the start screen.
 
 **Log ▾** in the title bar has **Open database…** and **New database…**, as well as the logs.
 

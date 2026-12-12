@@ -1,7 +1,7 @@
 # Settings
 
 **Settings…** in the title bar has a tab for each part. The station details from the [setup guide](Getting-Started#the-setup-guide)
-are kept here too; **About › Run the setup guide…** goes through it again.
+are kept here too; **More ▾ › About QSOXchange › Run the setup guide…** goes through it again.
 
 | Tab | What's there |
 | --- | --- |

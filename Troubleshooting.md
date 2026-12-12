@@ -2,7 +2,7 @@
 
 ## Asking for help
 
-**About › Copy diagnostics report** (or **Save as a file…**) gathers what's needed to help you: the version and system, the database
+**More ▾ › About QSOXchange › Copy diagnostics report** (or **Save as a file…**) gathers what's needed to help you: the version and system, the database
 and log, the state of every connection (radio, rotator, WSJT-X, DX cluster, RBN, PSK Reporter), the connection log, QSOXchange's
 recent messages and any crash (with how long start-up took, `start-up: ready after … ms`, for a slow start), and your settings
 **with every password, key and token left out**.
@@ -61,6 +61,6 @@ JTAlert or GridTracker also listen, use a multicast address such as `224.0.0.1` 
 | --- | --- |
 | A black or white window on macOS | Big Sur (11.0) or later is needed. |
 | macOS says the app can't be opened | Right-click it and choose **Open** the first time. |
-| The panels are in a muddle | **About › Reset panel layout**. |
+| The panels are in a muddle | **More ▾ › About QSOXchange › Reset panel layout**. |
 | A custom contest is missing | Its file has a mistake: the start screen lists it. See [Custom contests](Custom-Contests). |
 | Something went wrong with the log | Your hourly [backups](Your-Data-and-Backups) are in the Backups folder beside your database. |

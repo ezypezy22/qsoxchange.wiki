@@ -48,7 +48,7 @@ QSOXchange can't check those two: they're up to you. Log every contact, even sho
   - **Plan**: see [Before you go](#before-you-go).
 - The **Park** panel: each reference's name, type, state, grid square and position, and a map of the park.
 - The **Park spots** panel: other activators on the air now, for park-to-park (see [Park spots](#park-spots)).
-- **The keyer**: `{PARK}` in a CW message sends your park (`AU 1961`). **POTA messages** in **Keyer…** fills Run with CQ POTA, the
+- **The keyer**: `{PARK}` in a CW message sends your park (`AU 1961`). **POTA messages** on the **Keyer** tab of Settings fills Run with CQ POTA, the
   report, TU, park-to-park and more.
 - **Names** are filled in from any of your logs, so the regulars are named without QRZ.com.
 
