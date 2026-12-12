@@ -17,6 +17,7 @@ This wiki explains how to use it. For what changed in each version, see the
 
 - [General logging and DXCC](General-Logging-and-DXCC): countries, "new ones", year in review
 - [Awards](Awards): DXCC, CQ WAZ, WAC, CQ WPX, WAS, IOTA, DX Marathon and VUCC, and what to claim
+- [Park activations](Park-Activations): POTA and WWFF / VKFF, in the field and offline, and hunting parks
 - [DX cluster and spots](DX-Cluster-and-Spots): spots, filters, spotting, the SPOTTED alert, DXpeditions
 - [Band spectrum](Band-Spectrum): the spectrum and its waterfall
 - [World map](World-Map): spots, contacts, DXCC, aurora, who hears you

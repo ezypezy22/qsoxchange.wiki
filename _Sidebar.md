@@ -9,6 +9,7 @@
 **DX**
 - [General logging and DXCC](General-Logging-and-DXCC)
 - [Awards](Awards)
+- [Park activations (POTA, WWFF)](Park-Activations)
 - [DX cluster and spots](DX-Cluster-and-Spots)
 - [Band spectrum](Band-Spectrum)
 - [World map](World-Map)

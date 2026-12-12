@@ -18,6 +18,8 @@ works in a general log (contest logs don't record each contact's country). In a 
 | **DX Marathon** | CQ | countries and CQ zones *worked* in one calendar year | a score, no levels |
 | **VUCC** | ARRL | 4-character grid squares, on each band from 6 m to 10 GHz | 100 on 6 m and 2 m, 50 on 1.25 m and 70 cm, 25 on 33 cm and 23 cm, 10 above |
 | **Grid squares** | a report | grid squares on HF, 6 m, 2 m and 70 cm | none |
+| **POTA parks hunted** | POTA | parks *worked* (see [Hunting parks](Park-Activations#hunting-parks)) | 10, 25, 50, 100, then every 100 to 500, 750, 1000 |
+| **WWFF references hunted** | WWFF | references *worked* | 10 (VKFF), 44, 100, then every 100 to 500, 1000 |
 
 The levels are QSOXchange's reading of each sponsor's rules. **Check the sponsor's current rules before you apply**; the **Rules**
 link on each award opens them.
