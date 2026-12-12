@@ -24,6 +24,39 @@ works in a general log (contest logs don't record each contact's country). In a 
 The levels are QSOXchange's reading of each sponsor's rules. **Check the sponsor's current rules before you apply**; the **Rules**
 link on each award opens them.
 
+## WIA awards
+
+> *New in the release after 26.12.26.*
+
+The Wireless Institute of Australia's awards are listed under their own **WIA awards** heading, each with a **Rules** link to its
+page on the WIA's site. Claim them through the WIA's online awards system, which checks your contacts against LoTW and your QSL
+cards: those are what they count to start with.
+
+| Award | What counts | Levels |
+| --- | --- | --- |
+| **WIA DXCC** | DXCC countries, Open (mixed), Phone, CW or Data | 100, every 25 to 325, then each one to the Honour Roll (all but nine) and Excellence (all) |
+| **WIA Oceania** | Oceania's DXCC countries | 25, then every 5 to 55, 57 (Honour Roll) and all (Excellence) |
+| **Worked All VK Call Areas (HF)** | contacts with each call area, VK0 to VK9, on HF | every call area done |
+| **Worked All VK Call Areas (VHF)** | 1 contact each with VK0, VK1, VK7, VK8 and VK9, 3 each with VK2 to VK6, on 6 m and up | every call area done |
+| **Worked All States (VHF)** | VK1 to VK8, on 6 m and up | 8 |
+| **Islands of Australia** | the WIA's 56 IOTA groups (AN-016, Antarctica, only from a VK, AX or VI call) | 20, then every 5 to 50 (Honour Roll), 56 (Excellence) |
+| **WIA Grid Square** | grid squares: all HF bands together, then each band | HF 100, 6 m 50, 2 m 30, 70 cm 25, 23 cm 10, 13 cm and up 5 |
+| **VHF Century Club** | different stations on 6 m and up | 100 |
+| **Fifty on 50** | DXCC countries on 6 m | 50 |
+| **WIA Antarctic** | stations in Antarctica | 10 |
+
+**Worked All VK Call Areas (HF)** asks for a number of contacts with each call area. For a station in Australia (going by the log's
+callsign): VK2 to VK6, 10 each on at least 3 bands; VK1, VK7 and VK8, 3 each on at least 2 bands; VK0, 3 from at least 2 areas
+(Antarctica, Heard, Macquarie); VK9, 4 from at least 3 areas (Norfolk, Lord Howe, Christmas, Cocos, Willis, Mellish). From overseas:
+1 each with VK0, VK1, VK8 and VK9, and 3 each with VK2 to VK7. The table shows each area's count, such as **7/10**, until it's done;
+point at it for the bands or areas.
+
+Under the table, QSOXchange says what it can't check itself: for the VHF Century Club, how many of the stations are Australian (70
+of the 100 must be); for the Antarctic award, how many licensing authorities (six, one of them VK0).
+
+Not here yet: WIA DXCC Satellite, 5 Band, 9 Band and Elite 5 Band DXCC, and Heard All VK Call Areas (for listeners). The IARU's
+**Worked All Continents**, which the WIA issues to VK amateurs, is in the main list.
+
 ## The window
 
 **Down the left**, a card for each award: a bar to the next level (solid for confirmed, faint for worked), and the counts.
