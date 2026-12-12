@@ -35,7 +35,7 @@ This wiki explains how to use it. For what changed in each version, see the
 ## Station
 
 - [Radio control](Radio-Control): Hamlib, FLRig, TCI, FlexRadio
-- [Keyer](Keyer): voice and CW messages on F1–F12
+- [Keyer](Keyer): voice and CW messages on F1–F12, cut numbers, and ESM (Enter sends messages, as in N1MM+)
 - [Rotator](Rotator)
 - [Antenna (UltraBeam, SteppIR)](Antenna)
 - [WSJT-X and JTDX](WSJT-X-and-JTDX)
