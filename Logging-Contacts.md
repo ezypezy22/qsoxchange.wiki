@@ -9,7 +9,7 @@
    - **Super Check Partial** matches from MASTER.SCP and your log, plus N+1 calls (one character different). Calls already in the
      log are highlighted; click one to use it.
    - QRZ.com's name and location, if turned on.
-2. **Space** (or **Tab**) moves to the next field. **Enter** logs. **Esc** clears.
+2. **Space** (or **Tab**) moves to the next field. **Enter** logs. **Esc** stops sending and leaves what you typed (from 26.12.31); **Alt+W** or **Wipe** clears the line. In a contest, ESM can make Enter send the messages too: see [Keyer](Keyer#esm-enter-sends-messages).
 3. While a callsign is being typed, the log below shows only contacts with that station.
 
 ### The fields

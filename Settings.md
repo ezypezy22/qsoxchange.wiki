@@ -1,7 +1,7 @@
 # Settings
 
 **Settings…** in the title bar has a tab for each part. The station details from the [setup guide](Getting-Started#the-setup-guide)
-are kept here too; **More ▾ › About QSOXchange › Run the setup guide…** goes through it again.
+are kept here too; **About › Run the setup guide…** goes through it again.
 
 | Tab | What's there |
 | --- | --- |
@@ -24,7 +24,7 @@ when missing.
 ## Elsewhere
 
 - **Keyer** is a tab of Settings: see [Keyer](Keyer).
-- **More ▾ › About QSOXchange**: version and licence, updates, **Open my database when QSOXchange starts**, **Reset panel layout**, **Run the setup
+- **About** in the title bar: version and licence, updates, **Open my database when QSOXchange starts**, **Reset panel layout**, **Run the setup
   guide…** and **Copy diagnostics report**.
 
 ## Where settings are kept

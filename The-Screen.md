@@ -12,8 +12,8 @@ QSOXchange's window has no frame: the header is its title bar. Drag it anywhere 
 - **Settings…**: everything that's set, the radio, rotator and antenna included, each on its own tab (see [Settings](Settings)).
   (Up to 26.12.26, a Settings ▾ menu with Radio…, Rotator… and Antenna… windows.)
 - **Awards** (see [Awards](Awards)) and **Mission control**, then **View ▾**.
-- **More ▾**: **About QSOXchange**, and whatever doesn't fit in a narrow window. (Up to 26.12.29, **Keyer…** and **About** were
-  buttons of their own; the keyer is now a tab of Settings.)
+- **About**: version, updates, the setup guide and the diagnostics report. (In 26.12.30 it was in a **More ▾** menu; up to
+  26.12.29 **Keyer…** was a button too, and the keyer is now a tab of Settings.)
 - **The DXpedition ticker and messages.**
 - **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
   exports always use UTC.
@@ -50,7 +50,7 @@ chat, map, conditions, scores, Worked before and the rest.
 - **Pop out**: many panels can be opened in their own window, for a second screen. **Pop back in** (or closing the window) puts the
   panel back. Closing QSOXchange closes them all with it, at once (from 26.12.30).
 - **Widen the side column** by dragging its edge. Log columns can be resized by dragging their header edges (double-click resets).
-- **View ▾ › Reset panel layout** (or **About QSOXchange › Reset panel layout**, in More ▾) puts the view you're in back to how it started.
+- **View ▾ › Reset panel layout** (or **About › Reset panel layout**) puts the view you're in back to how it started.
 
 ## Mission control
 

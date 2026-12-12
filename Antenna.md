@@ -83,5 +83,5 @@ radio's frequency** to start with, and don't transmit while the elements move.
   retracted antenna stays in until **Tune to the radio**.
 
 Please report what you find on the [issues page](https://github.com/ezypezy22/qsoxchange/issues), with the controller (SDA 100 or
-SDA 2000) and its firmware, your antenna model, the interface version the window shows, and the diagnostics report (**More ▾ › About QSOXchange › Copy
+SDA 2000) and its firmware, your antenna model, the interface version the window shows, and the diagnostics report (**About › Copy
 diagnostics report**).

@@ -46,4 +46,4 @@ QSOXchange starts.
 
 ## Problems
 
-See [Troubleshooting](Troubleshooting#radio). **More ▾ › About QSOXchange › Copy diagnostics report** includes the radio connection's state.
+See [Troubleshooting](Troubleshooting#radio). **About › Copy diagnostics report** includes the radio connection's state.

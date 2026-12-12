@@ -8,8 +8,10 @@ On a Mac, **Alt** is the Option key, and **Ctrl** is ⌘ where noted.
 | --- | --- |
 | Space | Next field (in Name and Comment, types a space) |
 | Tab / Shift+Tab | Next / previous field, stopping on the Log button |
-| Enter | Log the contact |
-| Esc | Clear the entry line (and stop the keyer) |
+| Enter | Log the contact; with ESM on, send the next message (see [Keyer](Keyer#esm-enter-sends-messages)) |
+| Alt+Enter | With ESM, log without sending; without it, send TU (F3) and log |
+| Esc | Stop sending; what's typed stays |
+| Alt+W / Ctrl+W | Wipe the entry line |
 | Alt+Up / Alt+Down | Change band (no radio connected) |
 | Alt+Left / Alt+Right | Change mode (no radio connected) |
 | Alt+P | Spot the call on the DX cluster |
@@ -25,7 +27,10 @@ On a Mac, **Alt** is the Option key, and **Ctrl** is ⌘ where noted.
 | Alt+U | Switch Run / S&P |
 | Alt+R | CQ repeat on / off |
 | Ctrl+R (⌘R) | Go to the CQ repeat pause |
-| Esc | Stop sending (a second Esc clears the entry line) |
+| Esc | Stop sending, and drop messages waiting |
+| Ctrl+M | ESM on / off (in CW or phone, whichever you're in) |
+| Insert or ; | His call and the exchange (F5 + F2) |
+| ' | TU (F3) and log |
 | PgUp / PgDn | CW speed up / down by 2 wpm |
 
 ## Rotator

@@ -18,11 +18,35 @@ There are two sets of twelve messages: **Run** (for calling CQ) and **S&P** (for
 **Alt+R** turns CQ repeat on (or off): F1 (CQ) goes out again and again, with a pause between, until you type a call or press
 **Esc**. **Ctrl+R** (⌘R) jumps to the pause box beside CQ repeat; it's also on the Keyer tab.
 
-**Esc** stops any message at once and stops transmitting. A second Esc clears the entry line.
+**Esc** stops any message at once and stops transmitting. What you typed stays (from 26.12.31): **Alt+W** or **Wipe** clears it.
 
 **CW messages queue** (from 26.12.30), as in N1MM+: press F5 and then F2 straight away, and all of F5 goes out, then F2. Esc stops
 the one going out and drops any waiting. Pressing any F-key but F1 ends CQ repeat: the CQ going out finishes, and your message
-follows it.
+follows it. Messages sent one straight after another have a word space between them (from 26.12.31): F5 then F2 is `VK1ABC 5NN`,
+not `VK1ABC5NN`.
+
+## ESM, Enter sends messages
+
+*New in 26.12.31.* As in N1MM+, **Enter** can send the message the contact needs next, and log it at the end. **Ctrl+M**, or **ESM**
+on the keyer bar, turns it on or off for the mode you're in: CW and phone each have their own, and it starts off. It works in contest
+logs; in a general log Enter just logs.
+
+| You're in | On the entry line | Enter sends |
+| --- | --- | --- |
+| Run | no call | F1 (CQ) |
+| Run | a call | F5 + F2 (his call and the exchange), and goes to the exchange box |
+| Run | the exchange sent, what came back missing | F8 (AGN?) |
+| Run | what came back all there | F3 (TU), and logs |
+| S&P | until the exchange is in | F4 (your call); the cursor stays on the call, Space moves on |
+| S&P | the exchange all there | F2 (your exchange), and logs |
+
+- The key Enter will send is **lit blue** on the bar, and the **Log** button glows when the next Enter logs.
+- **A corrected call**: change the call after your exchange has gone, and the TU goes out with the new call first (CW).
+- On **phone**, keys without a recording are passed over, for you to say; recorded ones play one after another.
+- A dupe is worked like any other contact; the entry line still says DUPE.
+
+With ESM on or off: **Insert** or **;** sends F5 + F2, **'** sends F3 and logs, and **Alt+Enter** logs without sending (with ESM) or
+sends F3 and logs (without).
 
 ## Voice (phone)
 
@@ -79,5 +103,8 @@ Only the serial number is cut: a zone or anything else in the exchange goes as i
 | Alt+U | Switch Run / S&P |
 | Alt+R | CQ repeat on / off |
 | Ctrl+R (⌘R) | Go to the CQ repeat pause |
-| Esc | Stop sending (a second Esc clears the entry line) |
+| Esc | Stop sending, and drop messages waiting |
+| Ctrl+M | ESM on / off |
+| Insert or ; | F5 + F2 |
+| ' | F3 and log |
 | PgUp / PgDn | CW speed up / down |
