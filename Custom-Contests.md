@@ -64,8 +64,8 @@ default = "SINGLE-OP"
 | `[rework] kind` | `never`, `off` (no dupes), `block` (time blocks), `interval` (minutes between contacts) |
 | `[rework] per` | `band`, `mode`, `block` |
 | `[scoring] formula` | `sum_points`, `points_times_mults`, `block_points_times_mults` |
-| `[scoring.points] kind` | `fixed`, `region` (by country or continent), distance and others |
-| `[multiplier] kind` | `prefix`, `number`, `country`, `cq_zone`, `state`, `section`, `prefecture`, `itu_zone`, `society`, `callsign`, `iota`, `county` |
+| `[scoring.points] kind` | `fixed`, `region` (by country or continent), distance and others; for `distance`, `max_locator_chars = 4` measures between grid squares and takes 4-character locators (WW Digi) |
+| `[multiplier] kind` | `prefix`, `number`, `country`, `cq_zone`, `state`, `section`, `prefecture`, `itu_zone`, `society`, `callsign`, `iota`, `county`, `grid_field` (the received locator's first two letters) |
 | multipliers | several are allowed; `band_value` weights one by band (WAE) |
 | `qtc_points` | points for each QTC (WAE) |
 | `[[categories]]` | the Cabrillo categories offered in the log setup |

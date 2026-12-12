@@ -4,7 +4,7 @@
 
 | Region | Contests |
 | --- | --- |
-| **Worldwide** | CQ WW DX (CW, SSB) · CQ WPX (CW, SSB) · CQ 160 (CW, SSB) · IARU HF World Championship · CWops CWT |
+| **Worldwide** | CQ WW DX (CW, SSB) · CQ WPX (CW, SSB) · CQ 160 (CW, SSB) · WW Digi DX (CQ WW DIGI) · IARU HF World Championship · CWops CWT |
 | **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA VK Shires · Oceania DX (CW, SSB) · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
 | **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL Field Day |
 | **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) |
@@ -61,6 +61,19 @@ Some contests take the exchange in one box, typed with spaces:
 | CWops CWT | `BOB 1234` (name and number) |
 | VK Shires | `BU4` from VK, a CQ zone such as `32` from DX |
 | RSGB IOTA | `OC-001` (with or without the hyphen), or nothing from a non-island station |
+
+## WW Digi DX (CQ WW DIGI)
+
+*New in the release after 26.12.27.* FT4 and FT8 only, on 160, 80, 40, 20, 15 and 10 m, for 24 hours from 12:00 UTC on a
+Saturday in late August (check the date at [ww-digi.com](https://ww-digi.com/rules/)). Run WSJT-X or JTDX in its **WW Digi**
+contest mode and let it log to QSOXchange (see [WSJT-X and JTDX](WSJT-X-and-JTDX)): each contact comes in with its grid square.
+
+- **Exchange**: your 4-character grid square. Your locator in the log setup can be 6 characters; the contest uses its first 4.
+- **Points**: 1, plus 1 for each 3000 km between the centres of the two grid squares (5541 km is 2 points; the most is 7).
+- **Multipliers**: each grid field (the first two letters, such as QF or PM) on each band.
+- **Dupes**: each station once per band, FT4 or FT8.
+- **Score**: all the points times all the multipliers. The Cabrillo file (`WW-DIGI`) is due within 48 hours, uploaded at
+  ww-digi.com.
 
 ## The generic contest
 

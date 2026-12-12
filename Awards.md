@@ -26,7 +26,7 @@ link on each award opens them.
 
 ## WIA awards
 
-> *New in the release after 26.12.26.*
+> *New in 26.12.27.*
 
 The Wireless Institute of Australia's awards are listed under their own **WIA awards** heading, each with a **Rules** link to its
 page on the WIA's site. Claim them through the WIA's online awards system, which checks your contacts against LoTW and your QSL

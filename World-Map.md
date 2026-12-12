@@ -13,7 +13,7 @@ The World map tile shows spots, your contacts and who hears you, live. Pop it ou
   Reverse Beacon Network and PSK Reporter.
 - **Log**: every contact in the log as a dot in its band's colour, at its grid square, or else the middle of its country.
 - **Greyline**: the night side shaded, the greyline (dawn and dusk) as a band of its own, and a sun where it's overhead. (Called
-  **Night** before the release after 26.12.26.)
+  **Night** before 26.12.27.)
 - **Aurora**: NOAA SWPC's live OVATION forecast, a green glow where the aurora can be seen. Polar paths through it flutter.
 - **DXCC**: the land coloured by DXCC entity: confirmed, worked or not worked yet, with a count of each, and dots for entities too
   small to see. Pick a band under the map to see it for that band.
@@ -30,7 +30,7 @@ the station.
   10000 and 15000 km) and **Globe** (drag to turn it).
 - **◐** changes how the Earth looks: **Dots** (clearest under spots), **Satellite** (NASA's Blue Marble) or **City lights** (NASA's
   Black Marble), which work offline; or **Esri imagery** (satellite and aerial photos) or **Esri streets** (countries, roads and
-  places), fetched from Esri, so they need the internet (*new in the release after 26.12.26*). With Greyline on, Satellite shows
+  places), fetched from Esri, so they need the internet (*new in 26.12.27*). With Greyline on, Satellite shows
   city lights on the night side, and the others are shaded.
 - **Ambient** flies recent spots again between new ones so the map keeps moving; **Replay** flies the last half hour.
 

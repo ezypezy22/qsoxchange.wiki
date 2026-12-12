@@ -36,20 +36,24 @@ else can chat as you.
   choose **Post … in chat**. It goes to the **DX** room as `VK9XX 14025.0 Norfolk Island · CW up 2 (VK2YI 07:12Z)`, and the chat
   opens that room. *New in 26.12.25.*
 - **Who's online**: click the **N online** count to show or hide a column of who's online, each with a dot: **green** online,
-  **amber** away, **red** busy. It shows by itself in the chat's own window. *New in the release after 26.12.26.*
+  **amber** away, **red** busy. It shows by itself in the chat's own window. *New in 26.12.27.*
 - **Your status**: choose **Online**, **Away** or **Busy** beside the count. You go Away by yourself after ten minutes away from
-  QSOXchange, and back to Online when you return. *New in the release after 26.12.26.*
+  QSOXchange, and back to Online when you return. *New in 26.12.27.*
 - **Private messages**: click someone in the online column for a private conversation, in its own **✉** tab. Only the two of you
   see it, and the chat server doesn't keep it on disk. Someone on an older QSOXchange can't take one yet: the chat says so.
-  *New in the release after 26.12.26.*
+  *New in 26.12.27.*
 - **Rooms of your own**: **+ Room** makes a room, **open** to everyone or **locked** to the stations you invite (🔒). In your room,
   the bar above the messages has **Lock** or **Unlock**, **Invite** (from who's online), a ✕ on each member to take them out, and
   **Delete** (click twice). A member of someone else's locked room can **Leave**. You can have 3 rooms at a time.
-  *New in the release after 26.12.26.*
+  *New in 26.12.27.*
+- **Closing tabs**: the **×** on a tab closes it. A private conversation's comes back when that station writes again (or you click
+  them). On your own room, **×** deletes it (click twice: **Delete?**). On someone else's locked room you leave it; on an open one
+  the tab is hidden for you only, and **+ Room** lists hidden rooms with **↺** to bring one back. *New in the release after
+  26.12.27.*
 - Hiding the Chat panel keeps you connected and online, but quiet: no notifications while it's hidden.
 
 Private messages, rooms of your own and statuses need the chat server to be up to date as well as QSOXchange. With an older
-server, the chat works as before without them.
+server, the chat works as before without them, and a note under the online list says the server needs updating.
 
 The chat panel is in the **Advanced** view, and can be popped out.
 
