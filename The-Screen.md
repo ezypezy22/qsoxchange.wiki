@@ -9,8 +9,8 @@ QSOXchange's window has no frame: the header is its title bar. Drag it anywhere 
   **Log · sharing (2) ▾**. (Up to 26.12.24, a separate **Share ▾** button.)
 - **View ▾**: Minimal, Standard or Advanced (below), and POTA for a [park log](Park-Activations), and **Reset panel layout**. (Before 26.12.23, three Min, Std
   and Adv buttons.)
-- **Settings ▾**: **Settings…**, then **Radio…**, **Rotator…** and **Antenna…**, which open those tabs of Settings (see
-  [Settings](Settings)). (Up to 26.12.24, separate buttons; up to 26.12.26, separate windows.)
+- **Settings…**: everything that's set, the radio, rotator and antenna included, each on its own tab (see [Settings](Settings)).
+  (Up to 26.12.26, a Settings ▾ menu with Radio…, Rotator… and Antenna… windows.)
 - **Keyer…**, **About**, **Awards** (see [Awards](Awards)) and **Mission control**.
 - **The DXpedition ticker and messages.**
 - **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and

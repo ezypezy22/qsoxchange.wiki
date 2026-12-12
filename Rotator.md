@@ -2,7 +2,7 @@
 
 ## Connecting
 
-**Settings ▾ › Rotator…** in the title bar (the **Rotator** tab of Settings) connects to:
+The **Rotator** tab of **Settings…** in the title bar connects to:
 
 - **A controller on a USB or serial port (Hamlib)**: QSOXchange runs Hamlib's `rotctld` (included in the Windows installer). Choose
   **Other…** to enter a network address and port, such as `10.43.10.235:10010`, for a controller on a serial server (a Lantronix
@@ -50,6 +50,6 @@ As in N1MM+. On a Mac, Alt is the Option key.
 **The antenna turns, but the tile says PstRotator isn't answering** (and shows the heading last sent, marked *sent*): headings are
 getting through, but PstRotator's answer about where it points isn't coming back. PstRotator answers on the **next UDP port up**
 (12001, for 12000), so allow that port, or QSOXchange, through the firewall on the computer running QSOXchange. Check, too, that
-the address in **Settings ▾ › Rotator…** is PstRotator's computer in full (four numbers, such as `192.168.1.20`), or `127.0.0.1`
+the address in **Settings › Rotator** is PstRotator's computer in full (four numbers, such as `192.168.1.20`), or `127.0.0.1`
 on the same computer.
 

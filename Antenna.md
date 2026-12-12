@@ -1,10 +1,10 @@
 # Antenna
 
-> **UltraBeam is new in 26.12.24, SteppIR in 26.12.25.** If you don't see **Antenna…** (under **Settings ▾**, or in
-> 26.12.24 on the title bar), update QSOXchange. It hasn't been tried on many controllers yet: if something looks wrong, say so
+> **UltraBeam is new in 26.12.24, SteppIR in 26.12.25.** If you don't see an **Antenna** tab in **Settings…** (or
+> **Antenna…** under **Settings ▾** up to 26.12.26, on the title bar in 26.12.24), update QSOXchange. It hasn't been tried on many controllers yet: if something looks wrong, say so
 > on the [issues page](https://github.com/ezypezy22/qsoxchange/issues).
 
-**Settings ▾ › Antenna…** in the title bar (the **Antenna** tab of Settings) controls a motorised antenna through its controller:
+The **Antenna** tab of **Settings…** in the title bar controls a motorised antenna through its controller:
 
 - an **UltraBeam**, through its **RCU-06** controller;
 - a **SteppIR**, through its **SDA 100** or **SDA 2000** controller.
@@ -16,7 +16,7 @@ In a narrow window, Settings is under **More ▾**.
 ### UltraBeam
 
 1. Plug the RCU-06's USB port into the computer.
-2. Open **Antenna…**, choose **UltraBeam (RCU-06) on a USB port**, and pick its **Port** (**Refresh** looks again; **Other…** lets
+2. Open **Settings… › Antenna**, choose **UltraBeam (RCU-06) on a USB port**, and pick its **Port** (**Refresh** looks again; **Other…** lets
    you type one, such as `COM5` or `/dev/cu.usbserial-1410`).
 3. Click **Connect**. The window stays open and shows the antenna once it answers.
 
@@ -27,7 +27,7 @@ In a narrow window, Settings is under **More ▾**.
      and ground. The other pins carry 5 volts, so don't use a fully wired lead.
    - **SDA 2000**: its USB port.
 2. In the controller's own setup, note its **baud rate**, and put it in **AutoTrack** (General Frequency) mode.
-3. Open **Antenna…**, choose **SteppIR (SDA 100 or SDA 2000) on a serial or USB port**, pick the **Port** and the same **Baud
+3. Open **Settings… › Antenna**, choose **SteppIR (SDA 100 or SDA 2000) on a serial or USB port**, pick the **Port** and the same **Baud
    rate** as the controller, and click **Connect**.
 
 QSOXchange connects again by itself when it starts, and every few seconds if the controller is unplugged or switched off.

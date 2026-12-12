@@ -1,7 +1,7 @@
 # Radio control
 
 With a radio connected, the entry line's band, mode and frequency follow the radio, clicking a spot tunes it, and the keyer can key
-it. Choose **Settings ▾ › Radio…** in the title bar (the **Radio** tab of Settings), pick how to connect, and **Connect**. The connection is remembered and made again when
+it. Choose **Settings…** in the title bar, then the **Radio** tab, pick how to connect, and **Connect**. The connection is remembered and made again when
 QSOXchange starts.
 
 ## Ways to connect

@@ -34,7 +34,7 @@ so WSJT-X or JTDX tune and key the radio through QSOXchange: no OmniRig, and QSO
 spots and bands. *New in 26.12.24.*
 
 1. Close OmniRig and anything else using the radio's port.
-2. In QSOXchange, **Settings ▾ › Radio…** (in 26.12.24, **Radio…** on the title bar): **Radio on a USB or serial port (Hamlib)**,
+2. In QSOXchange, **Settings… › Radio** (up to 26.12.26, **Settings ▾ › Radio…**): **Radio on a USB or serial port (Hamlib)**,
    your model, port and baud rate. Tick **Share the radio with WSJT-X / JTDX** (port **4532**, Hamlib's usual), and **Connect**.
 3. In WSJT-X or JTDX, **Settings › Radio**: Rig **Hamlib NET rigctl**, Network Server `127.0.0.1:4532`, PTT Method **CAT**. **Test
    CAT** turns green, and **Test PTT** keys the radio.
