@@ -4,11 +4,11 @@
 
 | Region | Contests |
 | --- | --- |
-| **Worldwide** | CQ WW DX (CW, SSB) · CQ WPX (CW, SSB) · CQ 160 (CW, SSB) · WW Digi DX (CQ WW DIGI) · IARU HF World Championship · CWops CWT |
-| **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA VK Shires · Oceania DX (CW, SSB) · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
-| **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL Field Day |
-| **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) |
-| **Europe** | WAE DX (CW, SSB) · RSGB IOTA · YUDX |
+| **Worldwide** | CQ WW DX (CW, SSB) · CQ WW RTTY · CQ WPX (CW, SSB, RTTY) · CQ 160 (CW, SSB) · WW Digi DX (CQ WW DIGI) · IARU HF World Championship · CWops CWT · Stew Perry Topband Distance Challenge |
+| **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA Ross Hull Memorial · WIA VK Shires · Oceania DX (CW, SSB) · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
+| **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL 160 Meter · ARRL RTTY Roundup · ARRL International Digital · ARRL Field Day |
+| **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) · Asia-Pacific Sprint · Russian DX Contest |
+| **Europe** | WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) |
 | **Any** | **Generic contest**, for events that aren't listed |
 
 Several have been checked against real N1MM+ logs and score the same; others are written from the published rules. The
@@ -61,6 +61,9 @@ Some contests take the exchange in one box, typed with spaces:
 | CWops CWT | `BOB 1234` (name and number) |
 | VK Shires | `BU4` from VK, a CQ zone such as `32` from DX |
 | RSGB IOTA | `OC-001` (with or without the hyphen), or nothing from a non-island station |
+| CQ WW RTTY | `05 MA`: the zone, and a US state or Canadian province after it |
+| RSGB Commonwealth | nothing, or `HQ` from a society's headquarters station (the serial goes in its own box) |
+| ARRL RTTY Roundup, ARRL 160, Russian DX, WAG, SP DX, UBA DX, PACC, King of Spain | the home station's code (state, section, oblast, DOK, province) in the number box; a serial from anyone else in its box |
 
 ## WW Digi DX (CQ WW DIGI)
 
@@ -74,6 +77,17 @@ contest mode and let it log to QSOXchange (see [WSJT-X and JTDX](WSJT-X-and-JTDX
 - **Dupes**: each station once per band, FT4 or FT8.
 - **Score**: all the points times all the multipliers. The Cabrillo file (`WW-DIGI`) is due within 48 hours, uploaded at
   ww-digi.com.
+
+## Contests added in 26.12.28
+
+CQ WW RTTY, CQ WPX RTTY, ARRL RTTY Roundup, ARRL International Digital, ARRL 160 Meter, Russian DX, Stew Perry, RSGB
+Commonwealth, Asia-Pacific Sprint, WIA Ross Hull, WAG, SP DX, UBA DX, PACC and King of Spain are written from each sponsor's
+current rules. A few rules can't be worked out from your own log, and the log checkers apply them:
+
+- **Stew Perry**: the extra points for working a low-power or QRP station.
+- **UBA DX**: the bonus for stations outside Belgium.
+- **RSGB Commonwealth**: the latitude factor set each year for stations in the southern hemisphere.
+- **WIA Ross Hull**: the score shown is the best 7 days; a 2-day entry takes its best 2 days instead.
 
 ## The generic contest
 

@@ -29,8 +29,9 @@ link on each award opens them.
 > *New in 26.12.27.*
 
 The Wireless Institute of Australia's awards are listed under their own **WIA awards** heading, each with a **Rules** link to its
-page on the WIA's site. Claim them through the WIA's online awards system, which checks your contacts against LoTW and your QSL
-cards: those are what they count to start with.
+page on the WIA's site. Claim them through the WIA's online awards system, which checks your contacts against LoTW, eQSL and your
+QSL cards: those are what they count to start with. The WIA takes an eQSL only from an **Authenticity Guaranteed** station, so an
+eQSL from any other counts as worked. (From 26.12.28; if you'd ticked the boxes for a WIA award before, tick eQSL yourself.)
 
 | Award | What counts | Levels |
 | --- | --- | --- |
@@ -85,7 +86,10 @@ Each award starts with the confirmations its sponsor accepts: **LoTW** and **QSL
 **eQSL** or **QRZ.com** to count those as well (or untick one); QSOXchange remembers your choice for each award. The DX Marathon
 counts every contact worked, so it has no ticks.
 
-Confirmations come from [your online logbooks](Online-Logbooks-and-Confirmations) and the QSL status in each contact.
+Confirmations come from [your online logbooks](Online-Logbooks-and-Confirmations) and the QSL status in each contact. A status
+of **V** (verified), as DXKeeper writes it, counts as confirmed. When an imported file has the same contact twice, it's kept once,
+confirmed if either copy was. A log imported before 26.12.28 may have lost some of those: use **Import confirmations** with the
+same file to bring them back.
 
 ## Where the details come from
 
