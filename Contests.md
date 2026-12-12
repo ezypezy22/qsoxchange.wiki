@@ -67,7 +67,7 @@ Some contests take the exchange in one box, typed with spaces:
 
 ## WW Digi DX (CQ WW DIGI)
 
-*New in the release after 26.12.27.* FT4 and FT8 only, on 160, 80, 40, 20, 15 and 10 m, for 24 hours from 12:00 UTC on a
+*New in 26.12.28.* FT4 and FT8 only, on 160, 80, 40, 20, 15 and 10 m, for 24 hours from 12:00 UTC on a
 Saturday in late August (check the date at [ww-digi.com](https://ww-digi.com/rules/)). Run WSJT-X or JTDX in its **WW Digi**
 contest mode and let it log to QSOXchange (see [WSJT-X and JTDX](WSJT-X-and-JTDX)): each contact comes in with its grid square.
 
