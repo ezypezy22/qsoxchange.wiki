@@ -8,7 +8,7 @@
   **Other…** to enter a network address and port, such as `10.43.10.235:10010`, for a controller on a serial server (a Lantronix
   XPort, for one). Most of these take one connection at a time.
 - **A rotctld already running**.
-- **PstRotator**.
+- **PstRotator**, over UDP (port 12000 unless you've changed it). Turn on **Setup › UDP Control** in PstRotator.
 
 Also set:
 
@@ -44,3 +44,12 @@ As in N1MM+. On a Mac, Alt is the Option key.
 | Ctrl+Alt+J | Stop |
 | Alt+T | Short path; press again to switch between long and short |
 | Shift+Alt+T | Long path |
+
+## Troubleshooting PstRotator
+
+**The antenna turns, but the tile says PstRotator isn't answering** (and shows the heading last sent, marked *sent*): headings are
+getting through, but PstRotator's answer about where it points isn't coming back. PstRotator answers on the **next UDP port up**
+(12001, for 12000), so allow that port, or QSOXchange, through the firewall on the computer running QSOXchange. Check, too, that
+the address in **Settings ▾ › Rotator…** is PstRotator's computer in full (four numbers, such as `192.168.1.20`), or `127.0.0.1`
+on the same computer.
+

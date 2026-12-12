@@ -1,6 +1,6 @@
 # Antenna
 
-> **UltraBeam is new in 26.12.24; SteppIR in the release after.** If you don't see **Antenna…** (under **Settings ▾**, or in
+> **UltraBeam is new in 26.12.24, SteppIR in 26.12.25.** If you don't see **Antenna…** (under **Settings ▾**, or in
 > 26.12.24 on the title bar), update QSOXchange. It hasn't been tried on many controllers yet: if something looks wrong, say so
 > on the [issues page](https://github.com/ezypezy22/qsoxchange/issues).
 

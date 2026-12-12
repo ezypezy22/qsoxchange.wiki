@@ -36,7 +36,7 @@ You need **TQSL** installed, with your certificate and a **Station Location**.
 
 ## eQSL
 
-> **New in the release after 26.12.22.**
+> **New in 26.12.23.**
 
 Enter your eQSL.cc **username** and **password**, and **Test login**. If your eQSL account has more than one QTH (location), also
 enter the **QTH nickname** of the one this log is from.

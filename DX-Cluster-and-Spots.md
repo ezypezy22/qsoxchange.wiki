@@ -15,11 +15,12 @@ than knocking the other program off in turn.
 ## The DX cluster tile
 
 In a general log, the tile shows spots of countries you've **never worked**, or, if you choose, also countries **new on the spotted
-band**, from the last 10 minutes to 2 hours.
+band**, only DXpeditions, or **All spots** (every spot, with new countries marked **ATNO**, new bands marked with the band, and
+DXpeditions highlighted; *new in 26.12.26*), from the last 10 minutes to 2 hours.
 
 - **Click** a spot to put the call, band and mode on the entry line (and tune the radio there).
 - **Right-click** for **Look up** (a card with QRZ.com's details, and the distance and beam headings from your grid, short and long
-  path), **Work**, **Post … in chat** (with the chat on: it goes to the chat's DX room; *new in the release after 26.12.24*), and
+  path), **Work**, **Post … in chat** (with the chat on: it goes to the chat's DX room; *new in 26.12.25*), and
   **Turn rotator to…**.
 - **↻** asks the cluster for its recent spots again (`sh/dx`), when the list looks stale.
 - **The cog** opens the cluster settings.

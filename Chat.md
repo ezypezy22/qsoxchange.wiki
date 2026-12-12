@@ -25,15 +25,15 @@ else can chat as you.
   system notification (and flashes the taskbar button on Windows). Turn them off in **Settings › Chat**.
 - **Ping**: when you're in another program, a message from someone else plays a short, quiet two-note ping (once for a burst of
   messages). Turn it off, or hear it with **Test**, in **Settings › Chat**. If it stays silent, click anywhere in QSOXchange once
-  after starting it: some systems hold back sound until the window has been used. *New in the release after 26.12.23.*
+  after starting it: some systems hold back sound until the window has been used. *New in 26.12.24.*
 - **Emoji**: the 🙂 button beside **Send** opens a picker; click one to put it in your message. Typed `:)`, `:D`, `;)`, `:(`, `:P`,
-  `:O`, `:/` and `<3` show as emoji too. *New in the release after 26.12.24.*
+  `:O`, `:/` and `<3` show as emoji too. *New in 26.12.25.*
 - **Its own window**: the chat opens in a window of its own when QSOXchange starts (**Pop back in** puts it in the side panels for
   now). Turn that off in **Settings › Chat**. The window opens at 440 × 620; drag it to the size you like, and it opens that size
-  next time. *New in the release after 26.12.24.*
+  next time. *New in 26.12.25.*
 - **Post a spot**: right-click a spot in the [DX cluster](DX-Cluster-and-Spots) or on the [band spectrum](Band-Spectrum) and
   choose **Post … in chat**. It goes to the **DX** room as `VK9XX 14025.0 Norfolk Island · CW up 2 (VK2YI 07:12Z)`, and the chat
-  opens that room. *New in the release after 26.12.24.*
+  opens that room. *New in 26.12.25.*
 - Hiding the Chat panel keeps you connected and online, but quiet: no notifications while it's hidden.
 
 The chat panel is in the **Advanced** view, and can be popped out.

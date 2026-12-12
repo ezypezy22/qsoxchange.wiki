@@ -1,6 +1,6 @@
 # Awards
 
-> **New in the release after 26.12.22.** If you don't see **Awards** in the title bar, update QSOXchange.
+> **New in 26.12.23.** If you don't see **Awards** in the title bar, update QSOXchange.
 
 **Awards** in the title bar shows how far along you are with each award, worked out from your log, and lists what to claim. It
 works in a general log (contest logs don't record each contact's country). In a narrow window it's under **More ▾**.
@@ -40,7 +40,7 @@ link on each award opens them.
 - **Year and continent**: **All years** or one year, and **All continents** or one. Everything in the window then counts only the
   contacts made in that year, or with stations on that continent: the cards down the left, the mode boxes, the grid and the claim
   list. The line above the grid says what it's limited to ("3 more confirmed for the award (100) with Europe, in 2025"). Handy for
-  seeing what you worked this year, or which countries in Africa you still need. *New in the release after 26.12.23.*
+  seeing what you worked this year, or which countries in Africa you still need. *New in 26.12.24.*
 - **Claim list**: each confirmed one with the first contact that confirms it (on the band chosen, if any) and how it's confirmed.
   **Copy as CSV** puts it on the clipboard for a spreadsheet or an application.
 - **More DXCC…** (DXCC only) opens the DXCC window, with the DXCC Challenge, 5-Band DXCC and countries over time. See

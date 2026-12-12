@@ -1,6 +1,6 @@
 # Park activations (POTA, WWFF / VKFF)
 
-> **New in the release after 26.12.25.**
+> **New in 26.12.26.**
 
 QSOXchange logs park activations for **Parks on the Air (POTA)** and **World Wide Flora & Fauna (WWFF, VKFF in Australia)**,
 works in the field without the internet, and makes the files each program takes afterwards. Hunters chasing parks from home are
