@@ -7,7 +7,7 @@ QSOXchange's window has no frame: the header is its title bar. Drag it to move t
 - **Log ▾**: new, open and import logs, open or make a database, export, and in a contest its Cabrillo, score sheet and QTCs. At the
   bottom, share the open log or join one (see [Shared logging](Shared-Logging)); while it's shared the button says so, as
   **Log · sharing (2) ▾**. (Up to 26.12.24, a separate **Share ▾** button.)
-- **View ▾**: Minimal, Standard or Advanced (below), and **Reset panel layout**. (Before the release after 26.12.22, three Min, Std
+- **View ▾**: Minimal, Standard or Advanced (below), and POTA for a [park log](Park-Activations), and **Reset panel layout**. (Before 26.12.23, three Min, Std
   and Adv buttons.)
 - **Settings ▾**: **Settings…**, then **Radio…**, **Rotator…** and **Antenna…** (see [Antenna](Antenna)). (Up to 26.12.24, separate
   buttons.)
