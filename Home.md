@@ -48,3 +48,4 @@ This wiki explains how to use it. For what changed in each version, see the
 - [Settings](Settings): every Settings tab
 - [Your data and backups](Your-Data-and-Backups)
 - [Troubleshooting](Troubleshooting)
+- [Privacy](Privacy): what QSOXchange keeps, and what it sends where

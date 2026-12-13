@@ -37,3 +37,4 @@
 - [Settings](Settings)
 - [Your data and backups](Your-Data-and-Backups)
 - [Troubleshooting](Troubleshooting)
+- [Privacy](Privacy)
