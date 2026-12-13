@@ -1,8 +1,9 @@
 # Keyer
 
 F1–F12 send messages, as in N1MM+: recorded voice on phone, typed Morse on CW. Set it up on the **Keyer** tab of **Settings…**,
-with its **Voice** and **CW** parts, and **Save keyer**. Right-clicking an F-key opens it. (Up to 26.12.29, **Keyer…** in the title
-bar.)
+with its **Voice** and **CW** parts; the window's **Save** keeps your changes, and **Cancel** drops them. Right-clicking an F-key
+opens it. (Up to 26.12.29, **Keyer…** in the title bar. In 26.12.30 and 26.12.31 the tab had a **Save keyer** button of its own,
+and the window's Save didn't keep keyer changes.)
 
 ## Run and Search & Pounce
 

@@ -17,6 +17,12 @@ than knocking the other program off in turn.
 The tile is in general logs and, from 26.12.30, contest logs too, for search and pounce: click a spot to fill in its call and go to
 its frequency.
 
+**Who spotted it, the mode and the time** (from 26.12.32): when the tile is wide, popped out into its own window or with the side
+column dragged wider, each spot has **Mode**, **Time** (UTC) and **Spotter** columns. In the side column, **Details** (beside the
+time frame) adds a small second line under each spot with them and the spot's comment; it's off to start with, and remembered. The
+mode is QSOXchange's best guess: a mode the comment names, FT8 or FT4 on their usual frequencies, otherwise the band plan.
+Hovering over a spot shows everything.
+
 In a general log, the tile shows spots of countries you've **never worked**, or, if you choose, also countries **new on the spotted
 band**, only DXpeditions, or **All spots** (every spot, with new countries marked **ATNO**, new bands marked with the band, and
 DXpeditions highlighted; *new in 26.12.26*), from the last 10 minutes to 2 hours.
