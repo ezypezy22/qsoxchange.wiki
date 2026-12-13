@@ -4,11 +4,11 @@
 
 | Region | Contests |
 | --- | --- |
-| **Worldwide** | CQ WW DX (CW, SSB) · CQ WW RTTY · CQ WPX (CW, SSB, RTTY) · CQ 160 (CW, SSB) · WW Digi DX (CQ WW DIGI) · IARU HF World Championship · CWops CWT · Stew Perry Topband Distance Challenge |
-| **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA Ross Hull Memorial · WIA VK Shires · Oceania DX (CW, SSB) · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
-| **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL 160 Meter · ARRL RTTY Roundup · ARRL International Digital · ARRL Field Day |
+| **Worldwide** | CQ WW DX (CW, SSB) · CQ WW RTTY · CQ WPX (CW, SSB, RTTY) · CQ 160 (CW, SSB) · WW Digi DX (CQ WW DIGI) · International FT Challenge · IARU HF World Championship · CWops CWT · Stew Perry Topband Distance Challenge |
+| **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA Ross Hull Memorial · WIA VK Shires · Oceania DX (CW, SSB) · ALARA Contest · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
+| **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL 160 Meter · ARRL RTTY Roundup · ARRL International Digital · ARRL Field Day · North American QSO Party (CW, SSB, RTTY) |
 | **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) · Asia-Pacific Sprint · Russian DX Contest |
-| **Europe** | WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) |
+| **Europe** | WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) · Scandinavian Activity Contest (CW, SSB) |
 | **Any** | **Generic contest**, for events that aren't listed |
 
 Several have been checked against real N1MM+ logs and score the same; others are written from the published rules. The
@@ -62,6 +62,8 @@ Some contests take the exchange in one box, typed with spaces:
 | ARRL Sweepstakes | the serial in its box, then `A 72 CT` (precedence, check, section) |
 | ARRL Field Day | `3A CT` (class and section) |
 | CWops CWT | `BOB 1234` (name and number) |
+| NAQP | `TREY CA` (name and state, province or prefix); a name alone from outside North America |
+| ALARA Contest | `JENNY YL` (name, and ALARA if a member, otherwise YL or OM) |
 | VK Shires | `BU4` from VK, a CQ zone such as `32` from DX |
 | RSGB IOTA | `OC-001` (with or without the hyphen), or nothing from a non-island station |
 | CQ WW RTTY | `05 MA`: the zone, and a US state or Canadian province after it |
@@ -91,6 +93,30 @@ current rules. A few rules can't be worked out from your own log, and the log ch
 - **UBA DX**: the bonus for stations outside Belgium.
 - **RSGB Commonwealth**: the latitude factor set each year for stations in the southern hemisphere.
 - **WIA Ross Hull**: the score shown is the best 7 days; a 2-day entry takes its best 2 days instead.
+
+## Contests added in 26.12.33
+
+- **North American QSO Party (NAQP)**, CW, SSB and RTTY: 12 hours; 1 point a contact; states (Alaska and Hawaii too), DC,
+  Canadian provinces and the other North American countries as multipliers on each band. Every contact has a North American
+  station in it (Hawaii counts); from outside North America you send your name only.
+- **Scandinavian Activity Contest (SAC)**, CW and SSB: Scandinavian stations score 2 for Europe and 3 beyond, with DXCC countries
+  as multipliers; everyone else scores for Scandinavian stations (1, or 3 on 80 and 40 m from outside Europe), with their call
+  areas as multipliers (SM3, SK3 and 7S3 are one; LA/G3XYZ is LA0).
+- **ALARA Contest**: 5 points for an ALARA member, 4 for another YL and (for a YL) 3 for an OM; OMs work YLs only; CW double; no
+  multipliers; a station again after more than an hour. ALARA asks for the log in Word or Excel, not Cabrillo.
+- **International FT Challenge**: the December FT4 and FT8 contest that replaced the FT Roundup: grid square exchange, 1 point
+  plus 1 for each 3000 km, grid fields as multipliers on each band.
+
+### Time on the air
+
+Where the rules limit how long a single operator may be on the air, **Contest info** shows the time used against it ("7h 40m of
+10h on the air"), amber near the limit and red past it: NAQP 10 of 12 hours, ARRL 10 Meter 36 of 48, Sweepstakes, RTTY Roundup,
+ARRL Digital and the FT Challenge 24 of 30, CQ WPX RTTY 30 of 48 (breaks of an hour), Stew Perry 14 of 24.
+
+### Assisted or not
+
+If the log setup's **Assisted** category says **NON-ASSISTED**, the DX cluster panel and the band spectrum remind you that using
+spots makes it an assisted entry.
 
 ## The generic contest
 

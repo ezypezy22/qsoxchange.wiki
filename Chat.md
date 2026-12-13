@@ -36,7 +36,9 @@ else can chat as you.
   choose **Post … in chat**. It goes to the **DX** room as `VK9XX 14025.0 Norfolk Island · CW up 2 (VK2YI 07:12Z)`, and the chat
   opens that room. *New in 26.12.25.*
 - **Who's online**: click the **N online** count to show or hide a column of who's online, each with a dot: **green** online,
-  **amber** away, **red** busy. It shows by itself in the chat's own window. *New in 26.12.27.*
+  **amber** away, **red** busy. It shows by itself in the chat's own window. *New in 26.12.27.* From 26.12.33 an away station's call
+  is shaded and in italics, and below the stations online come those seen in the chat in the last 30 days who aren't online now,
+  shaded with **✕** (hover for when they were last seen; remembered on your computer).
 - **Your status**: choose **Online**, **Away** or **Busy** beside the count. You go Away by yourself after ten minutes away from
   QSOXchange, and back to Online when you return. *New in 26.12.27.*
 - **Private messages**: click someone in the online column for a private conversation, in its own **✉** tab. Only the two of you

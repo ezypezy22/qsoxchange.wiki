@@ -31,7 +31,8 @@ Documents). You can turn that off in **About** or on the start screen.
 ### Choosing a log
 
 The log chooser lists each log with its name, type, station, number of contacts and when it was last used. Type to narrow the list
-by any of those; the arrow keys and Enter pick one, and Esc clears the search. Logs can be renamed and deleted here.
+by any of those; the arrow keys and Enter pick one, and Esc clears the search. Logs can be renamed and deleted here, and pinned to
+the top with **📌** (from 26.12.33): pins are kept in the database, so they go with it to another computer.
 
 ### A new log
 

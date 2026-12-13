@@ -31,6 +31,7 @@ On a Mac, **Alt** is the Option key, and **Ctrl** is ⌘ where noted.
 | Ctrl+M | ESM on / off (in CW or phone, whichever you're in) |
 | Insert or ; | His call and the exchange (F5 + F2) |
 | ' | TU (F3) and log |
+| = | The last message again |
 | PgUp / PgDn | CW speed up / down by 2 wpm |
 
 ## Rotator

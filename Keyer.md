@@ -108,4 +108,5 @@ Only the serial number is cut: a zone or anything else in the exchange goes as i
 | Ctrl+M | ESM on / off |
 | Insert or ; | F5 + F2 |
 | ' | F3 and log |
+| = | The last message again |
 | PgUp / PgDn | CW speed up / down |

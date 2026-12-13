@@ -15,7 +15,7 @@ QSOXchange's window has no frame: the header is its title bar. Drag it anywhere 
 - **About**: version, updates, the setup guide and the diagnostics report. (In 26.12.30 it was in a **More ▾** menu; up to
   26.12.29 **Keyer…** was a button too, and the keyer is now a tab of Settings.)
 - **The DXpedition ticker and messages.**
-- **Readouts**: the radio's frequency and mode, a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
+- **Readouts**: the radio's frequency and mode (with a red **TX** while the radio transmits, from 26.12.33), a WSJT-X light, and the UTC clock. Click the clock to show local time; the log and
   exports always use UTC.
 - **The accent colour slider**: drag it to recolour the whole interface; double-click it to go back to amber.
 - **The sun/moon icon**: dark or light appearance.

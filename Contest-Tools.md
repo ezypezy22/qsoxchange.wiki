@@ -7,8 +7,9 @@ A tile at the top of the side column in contest logs, after N1MM+'s Info window.
 - **The score** at a glance.
 - **Rate**: an hour's worth at the last 10 minutes' pace, the last hour, and the last 100 contacts; time since the last contact; a
   chart of contacts per hour.
-- **On and off time**: a gap of 30 minutes or more is a break. The longest break, any break going on now, time elapsed and time
-  left.
+- **On and off time**: a gap of 30 minutes or more is a break (an hour in CQ WPX RTTY). The longest break, any break going on
+  now, time elapsed and time left. Where the rules limit a single operator's time on the air, the time used against the limit,
+  amber near it and red past it (from 26.12.33).
 - **Gray line** at your station (from your grid) and at the country of the call being entered, flagging when either or both are
   within 45 minutes of sunrise or sunset.
 - **Contacts by band**, and when you were last spotted.
