@@ -41,6 +41,36 @@ the band is crowded it's worked stations that lose their labels.
 
 The call on the entry line is highlighted, and **✕ clear** under the scale takes it back off the entry line, as Esc does.
 
+### In a contest log
+
+> **New in 26.12.37.**
+
+In a contest log the spectrum works as N1MM+'s band map does: each spot is judged by the contest's own rules, the same way the
+entry line checks a call.
+
+| What you see                                   | Means                                                                  |
+| ---------------------------------------------- | ---------------------------------------------------------------------- |
+| Orange, a beam and halo, **MULT**              | A **new multiplier**                                                   |
+| The trace colour                               | A contact that counts, but no new multiplier                           |
+| Greyed and struck through                      | A **dupe** (worked already on this band), or a contact that doesn't count in this contest |
+
+Point at a spot for its multiplier and points ("New multiplier: JA2 · 3 points", or "Dupe: worked already on 20m"). The summary
+under the scale reads *N spots · M new mults · D dupes*. The spots are judged again when the band's spots change and when you
+log a contact, so a station you've just worked turns grey.
+
+### Who's on the air now
+
+> **New in 26.12.37.**
+
+With the [Reverse Beacon Network](DX-Cluster-and-Spots) on (Settings › DX cluster), CW and RTTY spots show what the skimmers hear:
+
+- **A small number after the call** is how many skimmers have heard the station in the last 10 minutes. It's green, with a green
+  ring round the dot, when one of them is on your continent.
+- **A faded label and dot** is a CW or RTTY spot no skimmer has heard in 10 minutes: the station has probably gone.
+
+Point at a spot for the best signal, the skimmer that heard it and the speed. Phone and data spots aren't marked: skimmers can't
+hear them. This is the same as the counts in the [DX cluster](DX-Cluster-and-Spots) list, asked again every 30 seconds.
+
 ## The waterfall
 
 Each bar under the trace is one station, at the frequency it was last spotted on.
@@ -62,6 +92,8 @@ A station drops off the spectrum and the waterfall 30 minutes after its latest s
 ## The next needed station
 
 > **New in 26.12.37.**
+
+In a contest log the buttons read **◀ Next** and **Next ▶**, and they (and the keys) go to the next station that isn't a dupe.
 
 **Ctrl+↑** and **Ctrl+↓** (⌘ on a Mac), or **◀ Needed** and **Needed ▶** under the spectrum, go to the next needed station up or
 down the band (on your chase list, a new country, or new on the band or mode). The radio tunes there and the call is filled in, as
@@ -85,7 +117,7 @@ The keys work when the spectrum has the focus: click on it first. Changing band 
 
 Below the scale, on the right:
 
-- **◀ Needed / Needed ▶**: the next needed station down or up the band (see above).
+- **◀ Needed / Needed ▶** (**◀ Next / Next ▶** in a contest log): the next needed station down or up the band (see above).
 - **− / +**: zoom out and in.
 - **Waterfall**: show or hide the waterfall.
 - **Sweep**: a band of light that crosses the spectrum every seven seconds, like a radar. It's for the look only and shows
