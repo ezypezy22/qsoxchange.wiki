@@ -76,8 +76,9 @@ and **Save video** records it as a WebM.
 
 ## Year in review
 
-**Year in review** tells a year on the air in seven story cards: contacts, countries and the new ones, the furthest contact, the
-busiest day and hour, the favourite band and mode, the rarest catch, and the year in numbers. They move on by themselves (or click,
+**Year in review** tells a year on the air in eight story cards: contacts, countries and the new ones, the furthest contact, the
+busiest day and hour, the favourite band and mode, the rarest catch, the holidays (your first contact of the year, and Christmas
+Day's and New Year's Day's contacts and countries; from 26.12.38), and the year in numbers. They move on by themselves (or click,
 or use the arrow keys). **Save this card** saves one as a square picture.
 
 ## See also

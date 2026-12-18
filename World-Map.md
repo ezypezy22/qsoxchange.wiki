@@ -21,6 +21,8 @@ The World map tile shows spots, your contacts and who hears you, live. Pop it ou
   or confirmed (LoTW or card) filled in, with a count. Pick a band to see one band. In a general log it counts every log in your
   database; in a contest log, that log.
 - **The beam**: with a rotator connected, where the antenna points.
+- **Santa** (Christmas Eve, from 26.12.38): a sleigh following midnight westward round the world, from the date line at 1200Z on
+  the 24th, with the time he has left. He shows in a replay of that time too.
 
 Each layer can be switched on and off. The band key under the map lists the bands in use: click one to show only that band.
 

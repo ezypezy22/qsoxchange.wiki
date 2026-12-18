@@ -34,6 +34,7 @@ QSOXchange connects to these services only when you turn them on, or use the fea
 | **ParksnPeaks** | Your ParksnPeaks user ID and API key, and your self-spots (callsign, park, frequency, mode, comment) |
 | **DX cluster** (the node you choose) | Your callsign, to log in. Spots you send are published to the cluster. |
 | **Reverse Beacon Network and PSK Reporter** | Your callsign, to find who is hearing you |
+| **Microsoft OneDrive** or **Dropbox** (cloud backups, from 26.12.38) | Your database backups, uploaded to QSOXchange's own folder in your own account. You sign in on the provider's own page; QSOXchange keeps only the sign-in it's given, in a file on your computer that only you can read, and never sees your password. It can reach only its own folder. Disconnecting removes the sign-in from your computer. |
 | **QSOXchange chat** (chat.vk2yi.com, run by the developer) | See below |
 
 Each of these services handles what it receives under its own privacy policy.

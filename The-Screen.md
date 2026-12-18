@@ -64,3 +64,14 @@ contest's time to go, and the live world map. **Full screen** (or F11) fills the
 - The accent colour slider recolours buttons, highlights and (unless you pick a fixed colour) the band spectrum.
 - When your computer is set to reduce animations, QSOXchange keeps still: no sweeps, ripples or sparks.
 - The window reopens at the size and place it was closed at.
+
+## The festive season
+
+> **New in 26.12.38.** From 1 December to 6 January only, by the computer's calendar.
+
+- **Band spectrum:** snow on the waterfall and fairy lights along the top; **❄** turns them off. See [Band spectrum](Band-Spectrum#the-toolbar).
+- **World map:** Santa on Christmas Eve. See [World map](World-Map#whats-drawn).
+- **Keyer:** `{SEASON}` sends MERRY XMAS, then HNY. See [Keyer](Keyer).
+- **New Year:** on 31 December (UTC) a countdown to 0000Z beside the clock, fireworks on the waterfall at 0000Z and at your local
+  midnight, and in everyday logs 🎆 beside each year's first contact.
+- **Year in review:** a holidays card.

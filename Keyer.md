@@ -82,6 +82,7 @@ Set the **speed** (wpm); **PgUp** and **PgDn** change it by 2 wpm while operatin
 | `!` | the call on the entry line |
 | `#` | the serial number |
 | `{EXCH}` | the exchange you send, as the entry line's Sent box shows it (599 goes out as `5NN`) |
+| `{SEASON}` | the season's greeting (from 26.12.38): `MERRY XMAS` up to Boxing Day, then `HNY` to 6 January, and nothing the rest of the year, so `TU {SEASON}` can stay on F3 all year |
 
 **▶ Send** tries a message, with `DX1CALL` and `009` filled in.
 

@@ -122,6 +122,9 @@ Below the scale, on the right:
 - **Waterfall**: show or hide the waterfall.
 - **Sweep**: a band of light that crosses the spectrum every seven seconds, like a radar. It's for the look only and shows
   nothing more. It's off while the computer is set to reduce animations.
+- **❄** (1 December to 6 January, from 26.12.38): the festive touches: snow falling down the waterfall, fairy lights along the
+  top, and fireworks on the waterfall for a minute after 0000Z and after your local midnight on New Year's Day. On unless turned
+  off; the snow and fireworks don't show when the computer is set to reduce animations.
 - **↻**: ask the cluster for its recent spots again (`sh/dx`), if the spectrum looks stale.
 - **Reset**: back to how it came: the app's colour, the usual height, the whole band, waterfall on, no sweep.
 - **The colour dots**: the trace colour. The first one follows the colour bar at the top of the window; the others are amber,

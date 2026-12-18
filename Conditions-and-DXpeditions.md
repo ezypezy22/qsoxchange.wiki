@@ -10,6 +10,8 @@ starts on whichever it is at your station.
 - The band you're on glows.
 - Click a band to go there. Over TCI the radio tunes to where you last operated on it.
 - It refreshes every three hours and works offline from its last copy.
+- **Bands** (from 26.12.38) chooses the bands shown, from 160 m to 6 m. 60 m shows the 80–40 m forecast; HamQSL doesn't
+  forecast 160 m or 6 m, so they show **–**, but they're still there to click to. The choice is kept, in pop-out windows too.
 
 ## DXpeditions
 
