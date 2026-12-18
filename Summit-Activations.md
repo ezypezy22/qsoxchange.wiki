@@ -34,7 +34,8 @@ It's a general log underneath, so name and QTH lookups, DXCC, Awards and the onl
 ## Working without the internet
 
 As in a park log, a summit log doesn't send contacts to QRZ, Club Log, LoTW or eQSL as they're logged. Back home, **Upload new
-contacts** sends them.
+contacts** sends them. From 26.12.37 it doesn't fetch confirmations by itself either (**Fetch confirmations** still works when
+you ask), and doesn't pop up NEEDED alerts for countries, bands or modes you need; chase-list stations still alert.
 
 QSOXchange doesn't look summits up or show SOTA spots yet: that waits for SOTA's approval to use its services. References are
 taken as you type them.

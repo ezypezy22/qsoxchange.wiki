@@ -55,7 +55,8 @@ best 24 dB by JA1XYZ (AS), 2 on your continent"). A CW or RTTY spot no skimmer h
 A **NEEDED** alert pops up when a station you need is spotted, or decoded in WSJT-X: a new country, and, if ticked in **Settings ›
 DX cluster**, a country new on its band or mode, still unconfirmed, not on LoTW, or a new award unit. It says why, and has a
 **Turn** button for the rotator. A station on your chase list alerts too. In a contest log only new countries alert, and there are
-none in a non-assisted entry.
+none in a non-assisted entry. From 26.12.37, a park or summit log has no NEEDED alerts, as you're running stations there, not
+hunting them; chase-list stations still alert.
 
 Alerts wait while you're busy: while you're transmitting (so no chirp goes out on the air), and while a call is on the entry line,
 unless it's a new country or a chased station. The one kept back shows when you're done, if it's still fresh.

@@ -23,13 +23,21 @@ When the radio is connected, a red line marks its frequency.
 
 ### Colours
 
-| What you see                       | Means                                                  |
-| ---------------------------------- | ------------------------------------------------------ |
-| Orange, with a beam and halo       | A **new country**: not in your log at all              |
-| Yellow, with a beam and halo       | **New on this band**: worked, but not on this band     |
-| The trace colour, a shorter peak   | Already worked on this band                            |
-| A ring round the dot, and *DXP*    | A DXpedition                                           |
-| A ripple spreading from a dot      | A spot that has just come in                           |
+From 26.12.37 each spot is judged as the [DX cluster](DX-Cluster-and-Spots#what-each-spot-is-worth) judges it, and coloured by
+its best reason to work it. A needed spot's label carries the same tag as the cluster's.
+
+| What you see                                   | Means                                                                  |
+| ---------------------------------------------- | ---------------------------------------------------------------------- |
+| The app's colour, a beam and halo, **CHASE**   | On your **chase list**                                                 |
+| Orange, a beam and halo, **ATNO**              | A **new country**: not in your log at all                              |
+| Yellow, a beam and halo, the band or mode      | **New on this band** (`17m`) or **on this mode** (`CW`)                |
+| A dashed label                                 | Worth a look, not new: an award's new unit, or a confirmation to get   |
+| The trace colour, a shorter peak               | Already worked on this band                                            |
+| A ring round the dot, and *DXP*                | A DXpedition                                                           |
+| A ripple spreading from a dot                  | A spot that has just come in                                           |
+
+Point at a spot for every reason to work it and the beam heading, as in the DX cluster. Needed labels are placed first, so when
+the band is crowded it's worked stations that lose their labels.
 
 The call on the entry line is highlighted, and **✕ clear** under the scale takes it back off the entry line, as Esc does.
 
@@ -51,6 +59,17 @@ and worth a look before the pile-up starts.
 
 A station drops off the spectrum and the waterfall 30 minutes after its latest spot.
 
+## The next needed station
+
+> **New in 26.12.37.**
+
+**Ctrl+↑** and **Ctrl+↓** (⌘ on a Mac), or **◀ Needed** and **Needed ▶** under the spectrum, go to the next needed station up or
+down the band (on your chase list, a new country, or new on the band or mode). The radio tunes there and the call is filled in, as
+a click does. It starts from the call on the entry line, or else the radio's frequency, so pressing again walks along the band.
+Zoomed in, the spectrum moves to show it. When there's none further, it says so under the spectrum.
+
+The keys work wherever you're typing, while the spectrum is on show (the Advanced view).
+
 ## Moving around
 
 | To                                  | Do                                                               |
@@ -66,6 +85,7 @@ The keys work when the spectrum has the focus: click on it first. Changing band 
 
 Below the scale, on the right:
 
+- **◀ Needed / Needed ▶**: the next needed station down or up the band (see above).
 - **− / +**: zoom out and in.
 - **Waterfall**: show or hide the waterfall.
 - **Sweep**: a band of light that crosses the spectrum every seven seconds, like a radar. It's for the look only and shows

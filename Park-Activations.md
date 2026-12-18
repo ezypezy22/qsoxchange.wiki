@@ -84,7 +84,8 @@ Settings.
 A park is often out of reach of the internet, so a park log:
 
 - doesn't fetch confirmations by itself, and doesn't send contacts to QRZ, Club Log, LoTW or eQSL as they're logged (back home,
-  **Upload new contacts** sends them);
+  **Upload new contacts** sends them; **Fetch confirmations** still works when you ask);
+- from 26.12.37, doesn't pop up NEEDED alerts for countries, bands or modes you need (chase-list stations still alert);
 - uses what's kept on this computer: the parks' details and maps, looked up when the log was set up or opened with a connection,
   and the park lists (POTA's and VKFF's), downloaded weekly while you have a park log.
 

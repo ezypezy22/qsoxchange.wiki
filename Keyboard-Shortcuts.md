@@ -60,12 +60,11 @@ Mouse: double-click to edit, Ctrl/⌘-click to add to the selection, Shift-click
 
 ## Band spectrum
 
-Click the spectrum first.
-
 | Key | Does |
 | --- | --- |
-| + / − | Zoom in / out |
-| 0 | Whole band |
+| Ctrl+↑ / Ctrl+↓ (⌘↑ / ⌘↓) | The next needed station up / down the band: tune there and fill its call in (from 26.12.37; works while typing) |
+| + / − | Zoom in / out (click the spectrum first) |
+| 0 | Whole band (click the spectrum first) |
 
 ## Elsewhere
 
