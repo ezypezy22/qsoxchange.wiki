@@ -36,15 +36,20 @@ the top with **📌** (from 26.12.33): pins are kept in the database, so they go
 
 ### A new log
 
-Choose **New log**, then:
+Choose **New log**, then pick the **Type of log** (from 26.12.36):
 
-- **General logging (DX)** for an everyday logbook, with no contest rules. This is first in the list. See
-  [General logging and DXCC](General-Logging-and-DXCC).
-- **A contest**, grouped by region (Worldwide, Australia & Oceania, North America, Asia, Europe). Set the start time, your
-  callsign, category and exchange. See [Contests](Contests).
-- **Generic contest** for an event that isn't in the list.
+- **Contest**: a second dropdown, **Contest**, lists the contests, grouped by region (Worldwide, Australia & Oceania, North
+  America, Asia, Europe). Set the start time, your callsign, category and exchange. See [Contests](Contests).
+- **General Logging (DX)** for an everyday logbook, with no contest rules. Hunting parks and chasing summits from home is logged
+  here too. See [General logging and DXCC](General-Logging-and-DXCC).
+- **At a park (activating)**: a POTA or WWFF activation. See [Park activations](Park-Activations).
+- **On a summit (activating)**: a SOTA activation. See [Summit activations](Summit-Activations).
 
-A log is given a suggested name (such as "CQWW CW 2026"), which you can change.
+A log is given a suggested name (such as "CQWW CW 2026"), which you can change. A park or summit log left unnamed is named after
+the park or summit and the date.
+
+Your grid locator comes from Settings. A new park or summit log fills it in from where you are instead, and **Locate** beside it
+looks again in any log: see [Park activations](Park-Activations#your-grid-in-the-field).
 
 ## Bringing logs in
 

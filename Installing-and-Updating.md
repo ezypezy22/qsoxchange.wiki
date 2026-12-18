@@ -26,6 +26,8 @@ QSOXchange looks for a new version a few seconds after it starts. When there is 
 bar: click it and QSOXchange downloads the update, installs it and restarts. **About** has **Check for updates**, and a switch to
 stop it looking by itself. About also shows what's new in the update.
 
+On Windows, from 26.12.36, an update or a newer installer installs over the old version and keeps your saved panel layout.
+
 ## Uninstalling
 
 On Windows, the uninstaller closes QSOXchange (and any `rigctld` or `rotctld` it left running) first. Your settings are removed only

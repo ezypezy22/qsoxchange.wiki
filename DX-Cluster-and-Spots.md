@@ -37,6 +37,32 @@ DXpeditions highlighted; *new in 26.12.26*), from the last 10 minutes to 2 hours
 - **↻** asks the cluster for its recent spots again (`sh/dx`), when the list looks stale.
 - **The cog** opens the cluster settings.
 
+### What each spot is worth
+
+> **New in 26.12.36.**
+
+Every spot is judged for every reason to work it: on your **chase list**, a **new country**, new on its **band**, new on its
+**mode**, not yet confirmed on that band, confirmed by card but not LoTW, or a new unit for an award (a CQ zone, WPX prefix,
+continent, DX Marathon country or zone, or a WIA award). What's needed is judged across every log in your database. The tile tags
+each spot with its best reason; point at a spot to see them all, with the beam heading and distance.
+
+**Who's hearing it:** with RBN turned on, each spot shows how many Reverse Beacon Network skimmers heard the station on its band in
+the last 10 minutes, in green when one is on your continent. Its tooltip says which was strongest and where ("heard by 6 skimmers,
+best 24 dB by JA1XYZ (AS), 2 on your continent"). A CW or RTTY spot no skimmer has heard says so.
+
+### Needed-station alerts
+
+A **NEEDED** alert pops up when a station you need is spotted, or decoded in WSJT-X: a new country, and, if ticked in **Settings ›
+DX cluster**, a country new on its band or mode, still unconfirmed, not on LoTW, or a new award unit. It says why, and has a
+**Turn** button for the rotator. A station on your chase list alerts too. In a contest log only new countries alert, and there are
+none in a non-assisted entry.
+
+Alerts wait while you're busy: while you're transmitting (so no chirp goes out on the air), and while a call is on the entry line,
+unless it's a new country or a chased station. The one kept back shows when you're done, if it's still fresh.
+
+**The chirp:** the bell in the DX cluster tile turns a chirp on and off. It sounds for each new spot the list shows with its filter
+(New, Band, DXped or All), at most every couple of seconds, and a brighter two-note chirp for a needed or chased station.
+
 ### Filters
 
 Choose which **bands** (including a Microwave group, or HF only) and **modes** (CW, Phone, Digital) to show. Filtered spots are
@@ -62,7 +88,8 @@ notification. **Settings › DX cluster › Test the alert** shows it with a mad
 
 Turn these on in **Settings › DX cluster** to see who hears you:
 
-- **RBN**: skimmers hearing your CW and RTTY, over a live connection.
+- **RBN**: skimmers hearing your CW and RTTY, over a live connection. From 26.12.36 every station's skimmer spots are kept for a
+  quarter of an hour, not just yours, for the skimmer counts on spots.
 - **PSK Reporter**: stations hearing your FT8, FT4 and other digital signals, checked every five minutes.
 
 They appear on the [world map](World-Map) (the **Heard** layer and the **Heard chart**).

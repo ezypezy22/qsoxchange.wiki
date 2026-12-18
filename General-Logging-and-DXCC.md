@@ -15,14 +15,29 @@ The entry line shows the station's DXCC country, continent and CQ/ITU zones, and
 
 The marks under the band buttons show where the station and its country have been worked and confirmed.
 
+From 26.12.36, all of these count **every log in your database**, not only the open one, so a country worked in a contest isn't
+new in your everyday log.
+
+**Worked before** (from 26.12.36), beside the band strip, is a table of every band by phone, CW and data: the call you're typing
+in bold and its country faint, each marked worked or confirmed, across every log in your database.
+
 ## The side panel
 
 - **DXCC countries**: countries worked and confirmed overall, and buttons for **Award progress**, **▶ Time-lapse** and
   **Year in review**.
 - **By band**: worked and confirmed by band and by Phone, CW and Data, and **When bands open**.
 - **Worked before**: your earlier contacts with the call being typed.
+- **Chase list** (from 26.12.36): stations and countries you're after, on any band or only some. What's spotted goes to the top
+  (click it to go there), then those on a DXpedition now or soon. You're alerted when one is spotted or decoded in WSJT-X, and each
+  is ticked off once worked. It suggests DXpeditions to countries you haven't worked, and is kept in your database.
 
 The From and To dates above the log narrow the log and these counts (for example, contacts since 1 January 2026).
+
+## Parks and summits you work
+
+A contact's park or summit, set in its edit window or from a park spot, goes with it for the hunter and chaser awards. Once the log
+has one, a **Role** column tags those contacts **Hunt** (a park) or **Chase** (a summit). See [Park activations](Park-Activations#hunting-parks)
+and [Summit activations](Summit-Activations#chasing-summits).
 
 ## "New one!"
 

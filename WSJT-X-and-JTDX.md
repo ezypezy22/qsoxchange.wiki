@@ -43,6 +43,11 @@ Start QSOXchange and let it connect to the radio **before** WSJT-X or JTDX; star
 Only programs on the same computer can connect. If another program already has the port, Radio… says so: close it, or choose
 another port in both.
 
+## Needed stations in the decodes
+
+From 26.12.36, a station decoded in WSJT-X or JTDX that you need, or that's on your chase list, gets the same **NEEDED** alert as a
+DX cluster spot. See [DX cluster and spots](DX-Cluster-and-Spots#needed-station-alerts).
+
 ## The WSJT-X light
 
 Beside the clock in the title bar:

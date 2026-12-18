@@ -9,10 +9,10 @@ are kept here too; **About › Run the setup guide…** goes through it again.
 | **Log setup** | The open log's setup: contest, start, callsign, category, what you send. See [Contests](Contests). |
 | **Integrations** | **QRZ.com** (lookups and the QRZ Logbook), **Club Log**, **LoTW**, **eQSL**, and **ParksnPeaks** (for spotting yourself on a VKFF activation). See [Online logbooks and confirmations](Online-Logbooks-and-Confirmations) and [Park activations](Park-Activations). |
 | **Confirmations** | Fetching confirmations by itself, and reading them from an ADIF file. |
-| **DX cluster** | The cluster and login, spot filters (bands, modes, time), your own-spot alert and **Test the alert**, the Reverse Beacon Network and PSK Reporter. See [DX cluster and spots](DX-Cluster-and-Spots). |
+| **DX cluster** | The cluster and login, spot filters (bands, modes, time), your own-spot alert and **Test the alert**, which needed stations alert (new on a band or mode, unconfirmed, not on LoTW, award units), the Reverse Beacon Network and PSK Reporter. See [DX cluster and spots](DX-Cluster-and-Spots). |
 | **Chat** | The chat server, turning chat, its notifications and its ping on and off. See [Chat](Chat). |
 | **WSJT-X** | Listening for WSJT-X and JTDX. See [WSJT-X and JTDX](WSJT-X-and-JTDX). |
-| **Backups** | **Back up now**, how many to keep, where, and the newest backup's time. See [Your data and backups](Your-Data-and-Backups). |
+| **Backups** | **Back up now**, how many to keep, where, and the newest backup's time; and folders for ADIF backups as you log. See [Your data and backups](Your-Data-and-Backups). |
 | **Country file** | The cty.csv country file: when it was downloaded, and **Download**. |
 | **Check partial** | MASTER.SCP for Super Check Partial: **Download latest**, or import your own file. |
 | **Code lists** | Code lists contests check against, such as the WIA's VK Shires list. See [VK Shires](VK-Shires-and-NZART#the-shire-list). |

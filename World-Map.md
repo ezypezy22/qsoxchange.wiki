@@ -17,6 +17,9 @@ The World map tile shows spots, your contacts and who hears you, live. Pop it ou
 - **Aurora**: NOAA SWPC's live OVATION forecast, a green glow where the aurora can be seen. Polar paths through it flutter.
 - **DXCC**: the land coloured by DXCC entity: confirmed, worked or not worked yet, with a count of each, and dots for entities too
   small to see. Pick a band under the map to see it for that band.
+- **Grids** (from 26.12.36): the Maidenhead fields, then the squares and their names as you zoom in, and each square you've worked
+  or confirmed (LoTW or card) filled in, with a count. Pick a band to see one band. In a general log it counts every log in your
+  database; in a contest log, that log.
 - **The beam**: with a rotator connected, where the antenna points.
 
 Each layer can be switched on and off. The band key under the map lists the bands in use: click one to show only that band.

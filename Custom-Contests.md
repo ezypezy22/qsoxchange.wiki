@@ -10,8 +10,7 @@ new release, or to add a contest, put a `.toml` file in QSOXchange's `contests` 
 | macOS | `~/Library/Application Support/com.qsoxchange.app/contests/` |
 | Linux | `~/.config/com.qsoxchange.app/contests/` |
 
-**A file with the same `id` as a built-in contest replaces it.** Restart QSOXchange to pick up a change. For a one-off event, the
-built-in **Generic contest** may be all you need (see [Contests](Contests#the-generic-contest)).
+**A file with the same `id` as a built-in contest replaces it.** Restart QSOXchange to pick up a change.
 
 ## The easiest way
 

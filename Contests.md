@@ -9,7 +9,6 @@
 | **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL 160 Meter · ARRL RTTY Roundup · ARRL International Digital · ARRL Field Day · North American QSO Party (CW, SSB, RTTY) |
 | **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) · Asia-Pacific Sprint · Russian DX Contest |
 | **Europe** | WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) · Scandinavian Activity Contest (CW, SSB) |
-| **Any** | **Generic contest**, for events that aren't listed |
 
 Several have been checked against real N1MM+ logs and score the same; others are written from the published rules. The
 [CHANGELOG](https://github.com/ezypezy22/qsoxchange/blob/main/CHANGELOG.md) says which. **Check the current rules before each
@@ -23,7 +22,7 @@ marked invalid).
 
 ## Setting up a contest log
 
-**Log ▾ › New log…**, pick the contest, then fill in:
+**Log ▾ › New log…**, choose **Contest** as the **Type of log**, pick the contest from the **Contest** list, then fill in:
 
 - **Start time** and **your callsign**;
 - your **category** (single or multi-operator, power, and so on, as the contest has them) and any **overlay** (WIA contests offer
@@ -119,6 +118,8 @@ If the log setup's **Assisted** category says **NON-ASSISTED**, the DX cluster p
 spots makes it an assisted entry.
 
 ## The generic contest
+
+From 26.12.36, a new log no longer offers the generic contest. Logs made with it before still open and work as below.
 
 For events that aren't in the list (QRP hours, a sprint whose exchange is the temperature): name it, set its length and bands, and
 choose the exchange: nothing, a serial, a grid locator, or a text field. RST is optional. Nothing is a dupe and nothing is scored;

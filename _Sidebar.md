@@ -10,6 +10,7 @@
 - [General logging and DXCC](General-Logging-and-DXCC)
 - [Awards](Awards)
 - [Park activations (POTA, WWFF)](Park-Activations)
+- [Summit activations (SOTA)](Summit-Activations)
 - [DX cluster and spots](DX-Cluster-and-Spots)
 - [Band spectrum](Band-Spectrum)
 - [World map](World-Map)

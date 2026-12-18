@@ -1,6 +1,6 @@
 # QSOXchange privacy policy
 
-*Last updated 13 December 2026*
+*Last updated 18 December 2026*
 
 QSOXchange is a logging program for amateur radio. It runs on your own computer, and your logs stay there.
 **QSOXchange has no advertising, no analytics and no tracking, and nothing about you is sold or shared.** The developer
@@ -14,6 +14,10 @@ a bug report.
   (below). The settings file can be read only by your own account on the computer.
 - **A diagnostics log**: messages and any crash, kept on your computer. **About › Copy diagnostics report** puts them
   together if you need help. Passwords and keys are left out, and the report goes nowhere unless you send it yourself.
+- **Your last known position**: when a new park or summit log, or **Locate**, finds where you are (to fill in your grid
+  locator), the position is kept on your computer for three hours, so the next log can use it. QSOXchange doesn't send it
+  anywhere; it becomes the grid locator in your log, which goes where your contacts go. Finding the position uses your
+  computer's own location service (or a GPS you plug in), which works under your system's own privacy settings and policy.
 
 ## What's sent, and only when you use it
 

@@ -24,6 +24,14 @@ each time only if it has changed. The newest **20** are kept.
 
 **Settings › Backups** has **Back up now**, how many to keep, where, and the newest backup's time.
 
+### ADIF backups as you log
+
+> **New in 26.12.36.**
+
+**Settings › Backups** can also keep each log as an `.adi` file in as many folders as you like: a second drive, a USB stick, a
+network share or a synced folder. Each is rewritten within a few seconds of a change. A folder that can't be written is said so and
+tried again, without holding up logging or the other folders. An `.adi` file opens in any logger.
+
 ### Restoring a backup
 
 1. Close QSOXchange.
