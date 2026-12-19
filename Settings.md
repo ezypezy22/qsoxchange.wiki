@@ -15,7 +15,7 @@ are kept here too; **About › Run the setup guide…** goes through it again.
 | **Backups** | **Back up now**, how many to keep, where, and the newest backup's time; and folders for ADIF backups as you log. See [Your data and backups](Your-Data-and-Backups). |
 | **Country file** | The cty.csv country file: when it was downloaded, and **Download**. |
 | **Check partial** | MASTER.SCP for Super Check Partial: **Download latest**, or import your own file. |
-| **Code lists** | Code lists contests check against, such as the WIA's VK Shires list. See [VK Shires](VK-Shires-and-NZART#the-shire-list). |
+| **Code and park lists** | Code lists contests check against, such as the WIA's VK Shires list (see [VK Shires](VK-Shires-and-NZART#the-shire-list)), and the AUSParks park list (see [AUSParks](Park-Activations#ausparks)). |
 | **Connections** | When the DX cluster, RBN, PSK Reporter and chat connected, dropped or were refused, and why. **Copy** puts it on the clipboard. |
 
 The country file and MASTER.SCP download by themselves at start-up when missing or more than a week old, and the VK Shires list

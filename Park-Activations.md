@@ -1,8 +1,9 @@
-# Park activations (POTA, WWFF / VKFF)
+# Park activations (POTA, WWFF / VKFF, AUSParks)
 
 > **New in 26.12.26.**
 
-QSOXchange logs park activations for **Parks on the Air (POTA)** and **World Wide Flora & Fauna (WWFF, VKFF in Australia)**,
+QSOXchange logs park activations for **Parks on the Air (POTA)**, **World Wide Flora & Fauna (WWFF, VKFF in Australia)** and,
+from 26.12.39, **AUSParks** (see [AUSParks](#ausparks)),
 works in the field without the internet, and makes the files each program takes afterwards. Hunters chasing parks from home are
 covered too: see [Hunting parks](#hunting-parks).
 
@@ -11,7 +12,8 @@ covered too: see [Hunting parks](#hunting-parks).
 1. **Log ▾ › New log…**, and under **Type of log** choose **At a park (activating)**.
 2. In **Your park (or parks)**, type the park's references, with commas between:
    - a POTA park, such as `AU-1961` (several at once, an n-fer, is fine);
-   - a WWFF reference, such as `VKFF-0195` (one at a time).
+   - a WWFF reference, such as `VKFF-0195` (one at a time);
+   - an AUSParks park, such as `AUS-0133` (from 26.12.39).
 
    Typing `au1961` is fine: it's tidied to `AU-1961`. Type one and QSOXchange offers the same park in the other program (**Two-fer?
    + VKFF-0195 Georges River National Park**), from the park lists.
@@ -27,11 +29,11 @@ It's a general log underneath, so name and QTH lookups, DXCC, Awards and the onl
 
 ## The rules it follows
 
-| | POTA | WWFF / VKFF |
-| --- | --- | --- |
-| **A valid activation** | 10 contacts at a park in one UTC day (sessions that day add up) | 10 for VKFF, 44 for WWFF elsewhere, built up over any number of activations |
-| **Duplicates** | the same call on the same band and mode (CW, phone or data) on the same UTC day | the same |
-| **Several parks** | an n-fer: each park gets the contacts | one reference at a time |
+| | POTA | WWFF / VKFF | AUSParks |
+| --- | --- | --- | --- |
+| **A valid activation** | 10 contacts at a park in one UTC day (sessions that day add up) | 10 for VKFF, 44 for WWFF elsewhere, built up over any number of activations | 10, built up over any number of visits to the park, counted across all your logs |
+| **Duplicates** | the same call on the same band and mode (CW, phone or data) on the same UTC day | the same | the same |
+| **Several parks** | an n-fer: each park gets the contacts | one reference at a time | alongside POTA and WWFF, for a three-fer |
 
 Any mode counts, VHF and UHF simplex too, but not through a repeater, IRLP or EchoLink. You and your gear must be inside the park.
 QSOXchange can't check those two: they're up to you. Log every contact, even short of an activation, so the hunters get credit.
@@ -107,6 +109,28 @@ and open POTA** (or ParksnPeaks) copies it and opens the page, to paste it in.
 
 A park-to-park contact carries the other station's reference of the same program. **Export ADIF** writes the parks too: POTA's in
 `MY_SIG` and `SIG`, WWFF's in `MY_WWFF_REF` and `WWFF_REF`.
+
+## AUSParks
+
+> **New in 26.12.39.** AUSParks starts on 1 January 2027: only contacts from then count.
+
+[AUSParks](https://ausparks.com) is Australia's own park program, with its own references (`AUS-0133`), separate from POTA's
+`AU-` parks and VKFF.
+
+- **Its park list is built in:** all 9,237 parks, named, placed and mapped offline, among the **Parks near you** and offered as
+  the same park in POTA or VKFF (**Three-fer?** for Georges River: `AU-1961`, `VKFF-0195`, `AUS-2733`). For a newer list, click
+  **Download CSV** on [ausparks.com/parks.php](https://ausparks.com/parks.php) with no filters, and load it in **Settings › Code
+  and park lists › AUSParks park list › Load a newer list…**.
+- **Its ten contacts can build up over visits.** The activation panel counts every contact from that park in all your logs
+  (each station once per band, mode and UTC day), marked **AUSParks, every visit**.
+- **Park-to-park:** type the other station's `AUS-` park in **Park**, as for POTA and WWFF.
+- **Hunting:** **AUSParks parks hunted** in Awards counts each park worked once. AUSParks hasn't published its award levels yet,
+  so the levels shown are milestones.
+- **Alerts:** **Plan › Copy, and open AUSParks** copies the alert and opens its upcoming activations page.
+- **Not yet:** AUSParks has no spotting or upload for apps. Spot yourself on [ausparks.com/spots.php](https://ausparks.com/spots.php)
+  and upload your log on its website once it opens. **Export ADIF** writes an AUSParks-only contact with `MY_SIG` AUSPARKS and
+  `MY_SIG_INFO`; the upload file will follow when AUSParks publishes its format. AUSParks references are never put in POTA's or
+  WWFF's files.
 
 ## Park spots
 
