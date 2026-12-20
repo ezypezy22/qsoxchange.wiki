@@ -10,6 +10,10 @@ A tile at the top of the side column in contest logs, after N1MM+'s Info window.
 - **On and off time**: a gap of 30 minutes or more is a break (an hour in CQ WPX RTTY). The longest break, any break going on
   now, time elapsed and time left. Where the rules limit a single operator's time on the air, the time used against the limit,
   amber near it and red past it (from 26.12.33).
+- **Fatigue** (from 26.12.40): while the contest is on, how long you've been on the air since your last break, with a
+  suggestion to take a short one after four hours; and, when you've been on the air most of the last hour but worked under
+  60% of your usual rate (over your time on the air before it, once there are two hours of it), **Rate down** with the
+  figures: tired, a band closing, or a run gone quiet. Point at either for more.
 - **Gray line** at your station (from your grid) and at the country of the call being entered, flagging when either or both are
   within 45 minutes of sunrise or sunset.
 - **Contacts by band**, and when you were last spotted.
@@ -65,6 +69,35 @@ in columns: Pace above By band, then Missing mults, the gauges and the DX cluste
   columns stay on one line, sharing the width; the DX cluster keeps the width that's left.
 - **⇥** on a panel sends it to the side panels, and **⇤** there brings it back.
 - **View ▾ › Reset panel layout** puts them back as they started.
+
+## Contest report
+
+*New in 26.12.40.* How the contest went, in one window: **Log ▾ › Contest report…**, or **Report** under the rate chart in
+Contest info. It works during the contest too, for how it's going so far.
+
+- **The figures**: the claimed score, QSOs, points, mults, dupes and invalid contacts; time on and off the air; your rate over
+  your time on the air; the best 60 minutes and the best 10 minutes, anywhere in the contest (not just on the hour).
+- **Against the year before**, from your earlier log of the same contest, at its end.
+- **Hour by hour**: each hour's contacts, by band. Hover over an hour for its count. The hours you were on the air but at
+  under 60% of your own rate are shaded.
+- **By band**: each band's QSOs, points, the multipliers first worked on it, dupes, and its share of the contacts.
+- **Time off** (every break, longest first) and the **slow hours**.
+- **Where**: continents, and the most-worked countries.
+- **Operators**, in a multi-operator log: each one's contacts and time on the air.
+- **Dupes**, the stations worked twice, and **not counted**: why contacts didn't count.
+
+**Copy as text** puts a plain summary on the clipboard, for a soapbox, a reflector or a club newsletter.
+
+## Score replay
+
+*New in 26.12.40.* The contest played back: **Log ▾ › Score replay…**, or **Replay** in Contest info.
+
+- **▶ Play** runs it at 10 minutes, an hour or 4 hours a second; drag the slider, or click or drag along the score chart, to
+  go to any minute.
+- At that minute: the **score, QSOs, mults and the last hour's rate**, each with the difference from the year before at the
+  same point (green ahead, red behind), from your earlier logs of the contest.
+- **The score over the whole contest**, this year solid and the other dashed, with where you are on it.
+- **Each band's contacts** by then, and **the latest contacts**, with new multipliers marked **MULT** and dupes struck out.
 
 ## Cabrillo
 

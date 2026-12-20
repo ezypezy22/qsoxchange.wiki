@@ -51,6 +51,8 @@ chat, map, conditions, scores, Worked before and the rest.
   panel back. Closing QSOXchange closes them all with it, at once (from 26.12.30).
 - **The DX cluster in the middle** (from 26.12.39): **⇤** in its heading moves it beside the log, and **⇥** moves it back. See
   [DX cluster and spots](DX-Cluster-and-Spots#in-the-middle).
+- **Contests** (from 26.12.40): the contests on now, with the exchange to listen for, and those in the next week. See
+  [Contests](Contests#contests-on-now-and-coming-up).
 - **Panels under the log** (contest logs, from 26.12.39): Pace, Missing mults, By band, the gauges and the DX cluster, in columns
   you can rearrange and resize. See [Contest tools](Contest-Tools#panels-under-the-log).
 - **Widen the side column** by dragging its edge. Log columns can be resized by dragging their header edges (double-click resets).

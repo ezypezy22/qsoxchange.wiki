@@ -8,7 +8,7 @@
 | **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA Ross Hull Memorial · WIA VK Shires · Oceania DX (CW, SSB) · ALARA Contest · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
 | **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL 160 Meter · ARRL RTTY Roundup · ARRL International Digital · ARRL Field Day · North American QSO Party (CW, SSB, RTTY) |
 | **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) · Asia-Pacific Sprint · Russian DX Contest |
-| **Europe** | WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) · Scandinavian Activity Contest (CW, SSB) |
+| **Europe** | 9A DX Contest · WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) · Scandinavian Activity Contest (CW, SSB) |
 
 Several have been checked against real N1MM+ logs and score the same; others are written from the published rules. The
 [CHANGELOG](https://github.com/ezypezy22/qsoxchange/blob/main/CHANGELOG.md) says which. **Check the current rules before each
@@ -52,6 +52,23 @@ Changing back to a one-series category clears it.
 - Where the exchange is an NZART branch number, it fills in from your last contact with that station.
 - The running score is in the side panel and in [Contest info](Contest-Tools).
 
+## Contests on now and coming up
+
+*New in 26.12.40.* Hear a contest and don't know which? The **Contests** panel, in the side panels of any log, lists:
+
+- **On now**: each contest QSOXchange knows that's running, with the time left, **the exchange to listen for** (RST + CQ zone,
+  say) and its modes;
+- **Coming up** in the next 7 days, with the start in your time, how long it runs and its exchange.
+
+**Start a log** opens New log on that contest, from its start, and **Rules** opens its rules. New log's **Contest** list has
+the same two at the top, and picking a contest starts the log when it does (this running of it, or the next). Choosing
+**Contest** as the Type of log starts on one that's on now, if there is one.
+
+It works offline, from when each contest runs: a rule in its file (the third full weekend of December, from 14:00 UTC, say).
+A few are set each year, and have that year's date only: Stew Perry and WW Digi. For contests QSOXchange can't log, the panel
+links the **WA7BNM Contest Calendar** and the **ARRL Contest Calendar**. It's hidden in the Minimal and POTA views; bring it
+back with **＋ Contests**. A [custom contest](Custom-Contests) can say when it runs with a `[[schedule]]` of its own.
+
 ## Exchanges at a glance
 
 Some contests take the exchange in one box, typed with spaces:
@@ -64,6 +81,7 @@ Some contests take the exchange in one box, typed with spaces:
 | NAQP | `TREY CA` (name and state, province or prefix); a name alone from outside North America |
 | ALARA Contest | `JENNY YL` (name, and ALARA if a member, otherwise YL or OM) |
 | VK Shires | `BU4` from VK, a CQ zone such as `32` from DX |
+| 9A DX Contest | `ZG` (a county's number-plate letters) from 9A, an ITU zone such as `59` from everyone else; send yours the same way |
 | RSGB IOTA | `OC-001` (with or without the hyphen), or nothing from a non-island station |
 | CQ WW RTTY | `05 MA`: the zone, and a US state or Canadian province after it |
 | RSGB Commonwealth | nothing, or `HQ` from a society's headquarters station (the serial goes in its own box) |
@@ -81,6 +99,21 @@ contest mode and let it log to QSOXchange (see [WSJT-X and JTDX](WSJT-X-and-JTDX
 - **Dupes**: each station once per band, FT4 or FT8.
 - **Score**: all the points times all the multipliers. The Cabrillo file (`WW-DIGI`) is due within 48 hours, uploaded at
   ww-digi.com.
+
+## 9A DX Contest
+
+*New in 26.12.40.* The Croatian DX Contest, on the third full weekend of December, from 14:00 UTC on the Saturday for 24
+hours. CW and SSB on 160 to 10 m; anyone works anyone, each station once per band and mode.
+
+- **Exchange**: RS(T) and, from outside Croatia, your **ITU zone** (59 from VK2, say); a 9A station sends its **county**, as the
+  letters on its number plates (ZG for Zagreb, ST for Split). The county is checked against the 34 in the rules.
+- **Points**, for a station outside 9A: a 9A station 10 on 160 to 40 m and 6 on 20 to 10 m; another continent 6 and 3; your own
+  continent, your own country included, 2 and 1. For a 9A station: another 9A station 1; Europe 4 on 160 and 80 m, 2 higher;
+  outside Europe 10 on 160 and 80 m, 8 on 40 m, 6 higher. Every contact from 23:00 to 04:59 UTC scores **2 more**.
+- **Multipliers**, on each band and mode: the counties, the ITU zones (a 9A station's from the country file) and the DXCC and
+  WAE countries.
+- **Score**: all the points times all the multipliers. The Cabrillo file (`9A-DX`, named yourcall.log) is due within 48 hours,
+  uploaded at [9adx-contest.com](https://9adx-contest.com/); a winner's log needs each contact's exact frequency, from CAT.
 
 ## Contests added in 26.12.28
 

@@ -27,8 +27,8 @@ This wiki explains how to use it. For what changed in each version, see the
 
 ## Contesting
 
-- [Contests](Contests): the contests included, setting a log up, dupes and scoring
-- [Contest tools](Contest-Tools): Contest info, rate graph, Pace, Missing mults, gauges, panels under the log, Cabrillo, score sheets, QTCs
+- [Contests](Contests): the contests included, what's on now and coming up, setting a log up, dupes and scoring
+- [Contest tools](Contest-Tools): Contest info, rate graph, Pace, Missing mults, gauges, panels under the log, fatigue, the contest report, score replay, Cabrillo, score sheets, QTCs
 - [VK Shires and NZART contests](VK-Shires-and-NZART)
 - [Custom contests](Custom-Contests): changing a contest's rules or adding your own
 - [Shared logging](Shared-Logging): several computers on one log
