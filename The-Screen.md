@@ -49,6 +49,10 @@ chat, map, conditions, scores, Worked before and the rest.
   returns it.
 - **Pop out**: many panels can be opened in their own window, for a second screen. **Pop back in** (or closing the window) puts the
   panel back. Closing QSOXchange closes them all with it, at once (from 26.12.30).
+- **The DX cluster in the middle** (from 26.12.39): **⇤** in its heading moves it beside the log, and **⇥** moves it back. See
+  [DX cluster and spots](DX-Cluster-and-Spots#in-the-middle).
+- **Panels under the log** (contest logs, from 26.12.39): Pace, Missing mults, By band, the gauges and the DX cluster, in columns
+  you can rearrange and resize. See [Contest tools](Contest-Tools#panels-under-the-log).
 - **Widen the side column** by dragging its edge. Log columns can be resized by dragging their header edges (double-click resets).
 - **View ▾ › Reset panel layout** (or **About › Reset panel layout**) puts the view you're in back to how it started.
 

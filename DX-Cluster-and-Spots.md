@@ -32,10 +32,18 @@ DXpeditions highlighted; *new in 26.12.26*), from the last 10 minutes to 2 hours
 
 - **Click** a spot to put the call, band and mode on the entry line (and tune the radio there).
 - **Right-click** for **Look up** (a card with QRZ.com's details, and the distance and beam headings from your grid, short and long
-  path), **Work**, **Post … in chat** (with the chat on: it goes to the chat's DX room; *new in 26.12.25*), and
-  **Turn rotator to…**.
+  path), **Work**, **Post … in chat** (with the chat on: it goes to the chat's DX room; *new in 26.12.25*),
+  **Turn rotator to…**, and (from 26.12.39) **Chase** the call or its country, on any band, for your
+  [chase list](General-Logging-and-DXCC#the-side-panel). The Chase panel can narrow the bands.
 - **↻** asks the cluster for its recent spots again (`sh/dx`), when the list looks stale.
 - **The cog** opens the cluster settings.
+
+### In the middle
+
+From 26.12.39, **⇤** in the tile's heading moves it beside the log, sharing the middle with it equally, and **⇥** moves it back to
+the side panels. Its grip moves it up or down like the log's, and dragging its edge next to the log makes it taller or shorter
+(double-click the edge to share equally again). Where it is, and its height, are kept. In a contest log it's among the
+[panels under the log](Contest-Tools#panels-under-the-log).
 
 ### What each spot is worth
 

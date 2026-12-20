@@ -18,6 +18,54 @@ A tile at the top of the side column in contest logs, after N1MM+'s Info window.
 
 [Mission control](The-Screen#mission-control) shows the score, rate and latest contacts on a second screen.
 
+## Pace, Missing mults and gauges
+
+From 26.12.39, three panels show how a contest is going, as VK Contest Analyzer does. They're in contest logs
+only, not park or summit activations, and hidden in the Minimal view. Point at any figure for what it means.
+
+### Pace
+
+How you're going, and how you're going against the same contest in another year. The other years are your earlier logs of the
+same contest in the database: import one with **Log › Import** to compare against it.
+
+- **QSOs**, **Mults**, **Last hour** (contacts in the last 60 minutes) and **Avg / hour**, large. With another year, each has the
+  difference from that year at the same point in the contest under it, green ahead and red behind.
+- **Time** into the contest, and where this pace would finish.
+- **Against** that year (pick one when there are several): the score ahead or behind, and where that year finished.
+- **A chart** of contacts over the whole contest: this time solid and shaded, the other year dashed, now a dotted line. **Hover over
+  it** for the rate at that time (the contacts in the hour up to it), with the QSOs and mults by then, this year and the other.
+
+### Missing mults
+
+The multipliers not worked yet: zones, countries, states, sections, shires and the like, wherever the contest's multipliers are a
+list to work through. Where they count on each band, it follows the entry line's band (or pick another).
+
+- **Worked of all there are**, and how many to go.
+- **Spotted now** at the top: the missing ones spotted in the last half hour. Click one to tune to it and fill in the call.
+- The rest as chips, lit where spotted.
+
+Contests counting prefixes, calls or references (CQ WPX, say) have nothing to list, and say so.
+
+### Gauges
+
+Dials for **Total QSOs** (dupes and invalid ones too), **Valid QSOs**, **Score** and **Mults**, and the **Countries**, **CQ zones**
+(of 40), **Band countries** (each country once on each band) and **% zones** worked, in any contest. Countries and zones come from
+each contact's own, or its call's in the country file. Where the contest's multipliers are a list, each kind gets a dial against
+all there are, and its percentage. The figure in the middle is the whole number (2,442,068), and the scales grow as you pass them.
+
+## Panels under the log
+
+In a contest log, from 26.12.39, **Pace**, **Missing mults**, **By band**, the **gauges** and the **DX cluster** sit under the log,
+in columns: Pace above By band, then Missing mults, the gauges and the DX cluster.
+
+- **Move a panel** by the grip on its top edge: above or below another to stack them, or between columns for a column of its own.
+- **Taller or shorter**: drag a panel's bottom edge, or the row's edge next to the log. **Wider or narrower**: drag a column's
+  right edge. Double-click an edge to go back.
+- A panel is never so short that its main part (the gauges, Pace's chart, the count) is cut off, nor taller than all it shows. The
+  columns stay on one line, sharing the width; the DX cluster keeps the width that's left.
+- **⇥** on a panel sends it to the side panels, and **⇤** there brings it back.
+- **View ▾ › Reset panel layout** puts them back as they started.
+
 ## Cabrillo
 
 **Log ▾ › Cabrillo…** previews the Cabrillo 3.0 file, with the contest names [vklogchecker.com](https://www.vklogchecker.com) and the

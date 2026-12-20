@@ -24,7 +24,8 @@ in bold and its country faint, each marked worked or confirmed, across every log
 ## The side panel
 
 - **DXCC countries**: countries worked and confirmed overall, and buttons for **Award progress**, **▶ Time-lapse** and
-  **Year in review**.
+  **Year in review**. From 26.12.39, **Show missing** lists the countries worked but not confirmed, with the stations worked in
+  each (call, band and mode), to chase a QSL from; the DXCC award has it as **Worked, not confirmed**.
 - **By band**: worked and confirmed by band and by Phone, CW and Data, and **When bands open**.
 - **Worked before**: your earlier contacts with the call being typed.
 - **Chase list** (from 26.12.36): stations and countries you're after, on any band or only some. What's spotted goes to the top

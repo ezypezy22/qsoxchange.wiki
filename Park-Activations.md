@@ -135,7 +135,8 @@ A park-to-park contact carries the other station's reference of the same program
 ## Park spots
 
 The **Park spots** panel lists the activators on the air now, from POTA and ParksnPeaks, newest first, refreshed each minute. Tick
-your band to see only its spots, or choose POTA or WWFF. Click one to tune to it and fill in its call and park. A park you haven't
+your band to see only its spots, or choose POTA or WWFF. From 26.12.39, a **country** filter lists the countries with spots now,
+busiest first (POTA's and WWFF's references for the same country together), and the choice is kept. Click one to tune to it and fill in its call and park. A park you haven't
 worked is marked **NEW**. It's in the POTA view. From 26.12.36 it's hidden in the Minimal, Standard and Advanced views: **＋ Park
 spots** at the foot of the side panels brings it back, and it stays.
 

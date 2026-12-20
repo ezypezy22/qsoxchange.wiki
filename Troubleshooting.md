@@ -7,7 +7,8 @@ and log, the state of every connection (radio, rotator, WSJT-X, DX cluster, RBN,
 recent messages and any crash (with how long start-up took, `start-up: ready after … ms`, for a slow start), and your settings
 **with every password, key and token left out**.
 
-Paste it into a [new issue](https://github.com/ezypezy22/qsoxchange/issues/new) with what you were doing and what you saw.
+Paste it into a [new issue](https://github.com/ezypezy22/qsoxchange/issues/new) with what you were doing and what you saw. From
+26.12.39, **About › Report a problem or suggest an idea** opens a new issue in your browser.
 
 **Settings › Connections** lists when each online connection connected, dropped or was refused, and why.
 
