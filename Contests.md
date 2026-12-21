@@ -64,6 +64,10 @@ Changing back to a one-series category clears it.
 the same two at the top, and picking a contest starts the log when it does (this running of it, or the next). Choosing
 **Contest** as the Type of log starts on one that's on now, if there is one.
 
+**Filters** (from 26.12.41): a **mode** (CW, Phone, RTTY or Digital: a contest with several shows under each), and **where
+the contest is from** (Australia & Oceania, Asia, Europe or North America, with the worldwide contests too, as they're open to
+it; or the worldwide ones alone). They apply to both lists and are kept on this computer.
+
 It works offline, from when each contest runs: a rule in its file (the third full weekend of December, from 14:00 UTC, say).
 A few are set each year, and have that year's date only: Stew Perry and WW Digi. For contests QSOXchange can't log, the panel
 links the **WA7BNM Contest Calendar** and the **ARRL Contest Calendar**. It's hidden in the Minimal and POTA views; bring it
