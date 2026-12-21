@@ -7,7 +7,7 @@
 | File | What happens |
 | --- | --- |
 | **ADIF from N1MM+** (or another contest logger) | A new log for the contest named in the file, with your callsign and the contest start, and its contacts, including exchanges N1MM+ writes (CQ WW zone, Sweepstakes precedence, check and section, ARRL DX state, JIDX prefecture, All Asian age). A file for a contest QSOXchange doesn't have is refused; use Import ADIF instead. |
-| **N1MM+ database** (`.s3db`) | A new log for each contest in it that QSOXchange has, with the callsign and CQ zone from the database. Contests QSOXchange doesn't have are listed as skipped. WAE QTCs come in too, and contacts N1MM+ hasn't yet written into the main file (its `-wal` file). |
+| **N1MM+ database** (`.s3db`) | A new log for each contest in it that QSOXchange has, with the callsign and CQ zone from the database. Contests QSOXchange doesn't have are listed as skipped. WAE QTCs come in too, and contacts N1MM+ hasn't yet written into the main file (its `-wal` file). From 26.12.40 N1MM+'s everyday **DX** logs come in as general logs (a contact logged twice within a minute comes in once), a VK shire or years licensed comes with each contact, VK Shires, ARRL 10 Meter, Trans-Tasman (VKTTRTTY) and Remembrance Day (VK_RD_RTTY) logs are recognised, and an IARU HF log keeps the zone it sent. |
 | **`.qsox`** (an earlier QSOXchange log) or **`.ovkcl`** (OpenVKCL) | A new log, deleted contacts included. |
 
 The file is read from a copy and never changed. Double-clicking a `.qsox` or `.ovkcl` file also imports it; double-clicking a `.qsodb`

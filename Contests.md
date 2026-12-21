@@ -4,11 +4,11 @@
 
 | Region | Contests |
 | --- | --- |
-| **Worldwide** | CQ WW DX (CW, SSB) · CQ WW RTTY · CQ WPX (CW, SSB, RTTY) · CQ 160 (CW, SSB) · WW Digi DX (CQ WW DIGI) · International FT Challenge · IARU HF World Championship · CWops CWT · Stew Perry Topband Distance Challenge |
+| **Worldwide** | CQ WW DX (CW, SSB) · CQ WW RTTY · CQ WPX (CW, SSB, RTTY) · CQ 160 (CW, SSB) · WW Digi DX (CQ WW DIGI) · International FT Challenge · IARU HF World Championship · CWops CWT · Stew Perry Topband Distance Challenge · K1USN SST · ICWC MST · WAE DX RTTY |
 | **Australia & Oceania** | WIA Remembrance Day · WIA John Moyle Memorial Field Day · WIA Trans-Tasman Low-Band · Harry Angel Memorial 80m Sprint · WIA VHF-UHF Field Day · WIA Ross Hull Memorial · WIA VK Shires · Oceania DX (CW, SSB) · ALARA Contest · NZART Jock White Memorial Field Day · NZART Memorial Contest · NZART Sangster Shield · NZART VHF DX Weekend · NZART VHF Field Day · NZART VHF Low Band · NZART Microwave |
-| **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL 160 Meter · ARRL RTTY Roundup · ARRL International Digital · ARRL Field Day · North American QSO Party (CW, SSB, RTTY) |
-| **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) · Asia-Pacific Sprint · Russian DX Contest |
-| **Europe** | 9A DX Contest · WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) · Scandinavian Activity Contest (CW, SSB) |
+| **North America** | ARRL DX (CW, SSB) · ARRL Sweepstakes (CW, Phone) · ARRL 10 Meter · ARRL 160 Meter · ARRL RTTY Roundup · ARRL International Digital · ARRL Field Day · North American QSO Party (CW, SSB, RTTY) · NCCC Sprint |
+| **Asia** | All Asian DX (CW, Phone) · JIDX (CW, SSB) · Asia-Pacific Sprint · Russian DX Contest · Holyland DX |
+| **Europe** | 9A DX Contest · WAE DX (CW, SSB) · RSGB IOTA · RSGB Commonwealth (BERU) · YUDX · Worked All Germany (WAG) · SP DX · UBA DX (CW, SSB) · PACC · King of Spain (CW, SSB) · Scandinavian Activity Contest (CW, SSB) · HA DX · EU DX · REF Contest (CW, SSB) · LZ DX |
 
 Several have been checked against real N1MM+ logs and score the same; others are written from the published rules. The
 [CHANGELOG](https://github.com/ezypezy22/qsoxchange/blob/main/CHANGELOG.md) says which. **Check the current rules before each
@@ -81,6 +81,10 @@ Some contests take the exchange in one box, typed with spaces:
 | NAQP | `TREY CA` (name and state, province or prefix); a name alone from outside North America |
 | ALARA Contest | `JENNY YL` (name, and ALARA if a member, otherwise YL or OM) |
 | VK Shires | `BU4` from VK, a CQ zone such as `32` from DX |
+| K1USN SST, NCCC Sprint | `BOB MA` (name and state or province), `BOB DX` from outside North America; NS has the serial in its box |
+| ICWC MST | `BOB` (your name), the serial in its own box |
+| EU DX Contest, LZ DX | an EU region (`DE01`) or a Bulgarian district from home stations, an ITU zone such as `59` from everyone else |
+| HA DX, Holyland, REF | the home station's county (`BP`), Area (`F15RH`) or department (`75`) in the number box; a serial from anyone else |
 | 9A DX Contest | `ZG` (a county's number-plate letters) from 9A, an ITU zone such as `59` from everyone else; send yours the same way |
 | RSGB IOTA | `OC-001` (with or without the hyphen), or nothing from a non-island station |
 | CQ WW RTTY | `05 MA`: the zone, and a US state or Canadian province after it |
@@ -114,6 +118,24 @@ hours. CW and SSB on 160 to 10 m; anyone works anyone, each station once per ban
   WAE countries.
 - **Score**: all the points times all the multipliers. The Cabrillo file (`9A-DX`, named yourcall.log) is due within 48 hours,
   uploaded at [9adx-contest.com](https://9adx-contest.com/); a winner's log needs each contact's exact frequency, from CAT.
+
+## Contests added in 26.12.40
+
+Written from each sponsor's current rules, each with a test of its scoring:
+
+- **K1USN SST** (Mondays 0000Z and Fridays 2000Z, up to 20 wpm) and **ICWC MST** (Mondays 1300Z and 1900Z, Tuesdays 0300Z, 20 to
+  25 wpm): an hour of CW. SST: name and state or DX, states, provinces and countries as multipliers. MST: name and serial, each
+  callsign a multiplier.
+- **NCCC Sprint** (Fridays 0230Z, 30 minutes): serial, name and location, NAQP's multipliers on each band. Its rule that you move
+  1 kHz after each contact isn't checked.
+- **HA DX** (January), **EU DX** (February), **REF Contest** CW (January) and SSB (February), **Holyland** (April) and **LZ DX**
+  (November): a home station's county, region, department, Area or district; everyone else a serial number or ITU zone. The
+  REF's published rules don't give a French station's points with other French stations: check them if you're in France.
+- **WAE DX RTTY** (November): unlike CW and SSB everyone works everyone, call areas (W1, VK3, JA6...) count as multipliers, and
+  QTCs go either way between continents.
+
+**Oceania DX** is scored from 26.12.40 as its rules have it: points by band (20 on 160 m, 10 on 80 m, 5 on 40 m, 1 on 20 m, 2 on
+15 m, 3 on 10 m), WPX prefixes on each band as multipliers, from 0600 UTC. A real N1MM+ log scores exactly as N1MM+ scored it.
 
 ## Contests added in 26.12.28
 
