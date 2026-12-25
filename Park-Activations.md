@@ -5,7 +5,8 @@
 QSOXchange logs park activations for **Parks on the Air (POTA)**, **World Wide Flora & Fauna (WWFF, VKFF in Australia)** and,
 from 26.12.39, **AUSParks** (see [AUSParks](#ausparks)),
 works in the field without the internet, and makes the files each program takes afterwards. Hunters chasing parks from home are
-covered too: see [Hunting parks](#hunting-parks).
+covered too: see [Hunting parks](#hunting-parks). From 26.12.41 you can log on a laptop and send the contacts home to your main
+logger afterwards: see [Field computers](Field-Computers).
 
 ## Starting a park log
 
@@ -89,7 +90,19 @@ A park is often out of reach of the internet, so a park log:
   **Upload new contacts** sends them; **Fetch confirmations** still works when you ask);
 - from 26.12.37, doesn't pop up NEEDED alerts for countries, bands or modes you need (chase-list stations still alert);
 - uses what's kept on this computer: the parks' details and maps, looked up when the log was set up or opened with a connection,
-  and the park lists (POTA's and VKFF's), downloaded weekly while you have a park log.
+  and the park lists (POTA's, VKFF's and, from 26.12.41, AUSParks'), downloaded weekly while you have a park log.
+
+### The park lists
+
+> **New in 26.12.41.**
+
+**Settings › Code and park lists › POTA, VKFF and AUSParks park lists** shows how many parks are on this computer and when they
+were downloaded. **Download now** fetches all three (about 10 MB in all), so a laptop going to the field can have them before it
+leaves, even with no park log yet. Once they're on the computer, they're downloaded again each week when QSOXchange starts with a
+connection, with or without a park log. If you never download them, they're never downloaded.
+
+A [field computer](Field-Computers#lists-kept-up-to-date) and its main logger also share their park lists: switch the laptop on at
+home before a trip and it gets the main logger's newer lists.
 
 ### Before you go
 
@@ -118,9 +131,10 @@ A park-to-park contact carries the other station's reference of the same program
 `AU-` parks and VKFF.
 
 - **Its park list is built in:** all 9,237 parks, named, placed and mapped offline, among the **Parks near you** and offered as
-  the same park in POTA or VKFF (**Three-fer?** for Georges River: `AU-1961`, `VKFF-0195`, `AUS-2733`). For a newer list, click
-  **Download CSV** on [ausparks.com/parks.php](https://ausparks.com/parks.php) with no filters, and load it in **Settings › Code
-  and park lists › AUSParks park list › Load a newer list…**.
+  the same park in POTA or VKFF (**Three-fer?** for Georges River: `AU-1961`, `VKFF-0195`, `AUS-2733`). From 26.12.41,
+  **Download now** in **Settings › Code and park lists** fetches the latest with POTA's and VKFF's (see
+  [The park lists](#the-park-lists)). Or click **Download CSV** on [ausparks.com/parks.php](https://ausparks.com/parks.php) with
+  no filters, and load it in **Settings › Code and park lists › AUSParks park list › Load a newer list…**.
 - **Its ten contacts can build up over visits.** The activation panel counts every contact from that park in all your logs
   (each station once per band, mode and UTC day), marked **AUSParks, every visit**.
 - **Park-to-park:** type the other station's `AUS-` park in **Park**, as for POTA and WWFF.
@@ -135,7 +149,7 @@ A park-to-park contact carries the other station's reference of the same program
 ## Park spots
 
 The **Park spots** panel lists the activators on the air now, from POTA and ParksnPeaks, newest first, refreshed each minute. Tick
-your band to see only its spots, or choose POTA or WWFF. From 26.12.39, a **country** filter lists the countries with spots now,
+your band to see only its spots, or choose POTA, WWFF or (from 26.12.41) AUSParks. From 26.12.39, a **country** filter lists the countries with spots now,
 busiest first (POTA's and WWFF's references for the same country together), and the choice is kept. Click one to tune to it and fill in its call and park. A park you haven't
 worked is marked **NEW**. It's in the POTA view. From 26.12.36 it's hidden in the Minimal, Standard and Advanced views: **＋ Park
 spots** at the foot of the side panels brings it back, and it stays.
@@ -146,6 +160,11 @@ From your everyday log:
 
 - click a spot in **Park spots** (bring the panel back with **＋ Park spots** first): the park goes on the entry line beside the call (**Park AU-1961 · Georges River National
   Park ✕**) and is logged with the contact;
+- or just type the call (from 26.12.41, thanks to Morgan, KQ4WLR): a station POTA or ParksnPeaks has spotted at a park on your
+  band gets its park filled in beside the call, marked **(from spots)**, and logged with the contact. A station spotted at two
+  parks on that band (a two-fer) gets both. A spot on another band is only offered beside the call (**Spotted at US-2946 … on
+  40m: use it?**), to click, as the activator may have moved on. **✕** takes it off. This works while **Park spots** is showing,
+  or in a summit log, and needs the internet; spots are fetched at most once a minute;
 - or set a contact's **Park** in its edit window (double-click it in the log).
 
 Parks are kept in the contact's ADIF fields (`POTA_REF`, `WWFF_REF`, `SIG` and `SIG_INFO`), so they go out in exports and to the

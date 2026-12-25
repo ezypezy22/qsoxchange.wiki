@@ -8,7 +8,10 @@ node, and **Remove** takes one off. It logs in with your callsign.
 
 If you also use another program on the same cluster, log in to one of them with an SSID such as `VK2YI-1`: a cluster allows one
 connection per login, and the newer one knocks the older one off. QSOXchange says when this happens, and stops reconnecting rather
-than knocking the other program off in turn.
+than knocking the other program off in turn. From 26.12.41 (thanks to Morgan, KQ4WLR) it also offers **Log in as VK2YI-1 here**:
+one click keeps that name and logs in with it (VK2YI-1 becomes VK2YI-2, and so on). Who hears you on the Reverse Beacon Network
+and PSK Reporter still goes by your callsign, without the -1. A [field computer](Field-Computers#the-dx-cluster) takes a -1 name
+by itself when it pairs.
 
 **Settings › Connections** lists when the cluster (and RBN, PSK Reporter and chat) connected, dropped or were refused, and why.
 

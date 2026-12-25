@@ -7,6 +7,17 @@ and log, the state of every connection (radio, rotator, WSJT-X, DX cluster, RBN,
 recent messages and any crash (with how long start-up took, `start-up: ready after … ms`, for a slow start), and your settings
 **with every password, key and token left out**.
 
+From 26.12.41 it leaves out more, so a report can be posted in an issue without a second look (thanks to Morgan, KQ4WLR):
+
+- your name, email, street address, city and postcode show as "(set, not shown)", and are hidden wherever else they turn up on
+  their own (a postcode of 2026 is hidden, the year in a date isn't);
+- your user name in folder paths shows as `~` (`C:\Users\ana\…` becomes `~\…`);
+- a password, key or token is hidden anywhere in the report, such as in an error a service sent back quoting what it was sent,
+  and so is any value given to a secret-named part of a web address (`?password=…`).
+
+Your callsign, grid square, state and country stay in, as they help sort out problems. A computer set up for
+[field computers](Field-Computers#asking-for-help) has an **Other devices** section too, with no keys in it.
+
 Paste it into a [new issue](https://github.com/ezypezy22/qsoxchange/issues/new) with what you were doing and what you saw. From
 26.12.39, **About › Report a problem or suggest an idea** opens a new issue in your browser.
 

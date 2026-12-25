@@ -9,8 +9,9 @@
 **DX**
 - [General logging and DXCC](General-Logging-and-DXCC)
 - [Awards](Awards)
-- [Park activations (POTA, WWFF)](Park-Activations)
+- [Park activations (POTA, WWFF, AUSParks)](Park-Activations)
 - [Summit activations (SOTA)](Summit-Activations)
+- [Field computers](Field-Computers)
 - [DX cluster and spots](DX-Cluster-and-Spots)
 - [Band spectrum](Band-Spectrum)
 - [World map](World-Map)

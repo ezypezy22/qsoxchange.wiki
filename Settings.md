@@ -15,11 +15,12 @@ are kept here too; **About › Run the setup guide…** goes through it again.
 | **Backups** | **Back up now**, how many to keep, where, and the newest backup's time; and folders for ADIF backups as you log. See [Your data and backups](Your-Data-and-Backups). |
 | **Country file** | The cty.csv country file: when it was downloaded, and **Download**. |
 | **Check partial** | MASTER.SCP for Super Check Partial: **Download latest**, or import your own file. |
-| **Code and park lists** | Code lists contests check against, such as the WIA's VK Shires list (see [VK Shires](VK-Shires-and-NZART#the-shire-list)), and the AUSParks park list (see [AUSParks](Park-Activations#ausparks)). |
+| **Code and park lists** | Code lists contests check against, such as the WIA's VK Shires list (see [VK Shires](VK-Shires-and-NZART#the-shire-list)), and, from 26.12.41, the POTA, VKFF and AUSParks park lists with **Download now** (see [The park lists](Park-Activations#the-park-lists)), and loading a newer AUSParks list from a file (see [AUSParks](Park-Activations#ausparks)). |
+| **Other devices** | From 26.12.41: this computer as a main logger that field computers send their logs to, or as a field computer; pairing, the paired computers, **Check the connection**, the hand-off history, and pairing and sending with files. See [Field computers](Field-Computers). |
 | **Connections** | When the DX cluster, RBN, PSK Reporter and chat connected, dropped or were refused, and why. **Copy** puts it on the clipboard. |
 
 The country file and MASTER.SCP download by themselves at start-up when missing or more than a week old, and the VK Shires list
-when missing.
+when missing. The park lists download weekly at start-up once they're on the computer, or while you have a park log.
 
 ## Elsewhere
 

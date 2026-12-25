@@ -1,6 +1,6 @@
 # QSOXchange privacy policy
 
-*Last updated 18 December 2026*
+*Last updated 26 December 2026*
 
 QSOXchange is a logging program for amateur radio. It runs on your own computer, and your logs stay there.
 **QSOXchange has no advertising, no analytics and no tracking, and nothing about you is sold or shared.** The developer
@@ -13,7 +13,8 @@ a bug report.
 - **Your settings**: in QSOXchange's settings folder. This includes the passwords and keys you enter for online services
   (below). The settings file can be read only by your own account on the computer.
 - **A diagnostics log**: messages and any crash, kept on your computer. **About › Copy diagnostics report** puts them
-  together if you need help. Passwords and keys are left out, and the report goes nowhere unless you send it yourself.
+  together if you need help. Passwords and keys are left out, and so are your name, email, street address, city and postcode,
+  and your user name in folder paths. The report goes nowhere unless you send it yourself.
 - **Your last known position**: when a new park or summit log, or **Locate**, finds where you are (to fill in your grid
   locator), the position is kept on your computer for three hours, so the next log can use it. QSOXchange doesn't send it
   anywhere; it becomes the grid locator in your log, which goes where your contacts go. Finding the position uses your
@@ -31,7 +32,7 @@ QSOXchange connects to these services only when you turn them on, or use the fea
 | **LoTW** (ARRL) | Contacts are signed and uploaded by ARRL's TQSL program on your computer. Your LoTW username and password fetch your confirmations. |
 | **eQSL** | Your eQSL username and password and the contacts you upload. Your eQSL inbox is fetched. |
 | **POTA** (pota.app) | Spot me sends your callsign, park, frequency, mode and comment, which are published as a spot. Park spots and the park list are downloaded. |
-| **ParksnPeaks** | Your ParksnPeaks user ID and API key, and your self-spots (callsign, park, frequency, mode, comment) |
+| **ParksnPeaks** | Your ParksnPeaks user ID and API key, and your self-spots (callsign, park, frequency, mode, comment). Park spots and the VKFF park list are downloaded. |
 | **DX cluster** (the node you choose) | Your callsign, to log in. Spots you send are published to the cluster. |
 | **Reverse Beacon Network and PSK Reporter** | Your callsign, to find who is hearing you |
 | **Microsoft OneDrive** or **Dropbox** (cloud backups, from 26.12.38) | Your database backups, uploaded to QSOXchange's own folder in your own account. You sign in on the provider's own page; QSOXchange keeps only the sign-in it's given, in a file on your computer that only you can read, and never sees your password. It can reach only its own folder. Disconnecting removes the sign-in from your computer. |
@@ -42,6 +43,7 @@ Each of these services handles what it receives under its own privacy policy.
 QSOXchange also downloads public information, without sending anything about you:
 
 - the country file (country-files.com) and MASTER.SCP (supercheckpartial.com);
+- AUSParks' park list (ausparks.com), from 26.12.41;
 - contest code lists;
 - DXpedition lists (NG3K);
 - propagation conditions (HamQSL) and aurora forecasts (NOAA);
@@ -49,6 +51,11 @@ QSOXchange also downloads public information, without sending anything about you
 - outside the Microsoft Store, new versions from GitHub.
 
 **Shared logging**, for a multi-operator station, connects your own computers to each other on your local network.
+
+**Field computers** (from 26.12.41) connect a laptop you log on in the field to your own main logger, on your local network or
+your own VPN, to send it your contacts and keep your park lists, country file and MASTER.SCP the same on both. Nothing goes
+anywhere else. The connection is encrypted, and each computer proves it's the one you paired, with a key made on that computer
+that never leaves it. See [Field computers](Field-Computers#security).
 
 ## QSOXchange chat
 

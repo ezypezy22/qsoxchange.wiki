@@ -9,7 +9,9 @@ All your logs are in **one SQLite database file** (`.qsodb`), by default `Docume
 - You can have more than one database (one for a club or a DXpedition, say): **Log ▾ › New database…** and **Open database…**.
 - Opening a log in a newer QSOXchange adds any new columns without changing its version, so an older QSOXchange can still open it.
 
-Don't open the same database from two computers over a network share: use [Shared logging](Shared-Logging) instead.
+Don't open the same database from two computers over a network share: use [Shared logging](Shared-Logging) instead. To log on a
+laptop away from home and bring the contacts back, give the laptop a database of its own and see
+[Field computers](Field-Computers): a copy of your main database won't pair.
 
 ## Backups
 

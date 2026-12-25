@@ -17,8 +17,9 @@ This wiki explains how to use it. For what changed in each version, see the
 
 - [General logging and DXCC](General-Logging-and-DXCC): countries, "new ones", worked before, the chase list, the gray line, what you need, QSL follow-up, year in review
 - [Awards](Awards): DXCC, CQ WAZ, WAC, CQ WPX, WAS, IOTA, DX Marathon, VUCC and the WIA awards, and what to claim
-- [Park activations](Park-Activations): POTA and WWFF / VKFF, in the field and offline, and hunting parks
+- [Park activations](Park-Activations): POTA, WWFF / VKFF and AUSParks, in the field and offline, and hunting parks
 - [Summit activations](Summit-Activations): SOTA, on a summit and offline, and chasing summits
+- [Field computers](Field-Computers): log on a laptop in the field, and send the contacts home to your main logger
 - [DX cluster and spots](DX-Cluster-and-Spots): spots, what each is worth, needed-station alerts, filters, spotting, the SPOTTED alert
 - [Band spectrum](Band-Spectrum): the spectrum and its waterfall
 - [World map](World-Map): spots, contacts, DXCC, grid squares, aurora, who hears you

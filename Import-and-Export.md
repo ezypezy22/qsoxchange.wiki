@@ -32,6 +32,18 @@ opens that database.
 
 In a general log, the From and To dates above the log also narrow the ADIF export.
 
+## Record IDs
+
+> **New in 26.12.41.**
+
+Every contact has its own record ID, the same in every copy of it: its database's random ID and a number, such as
+`3f9c2a71b0d4-42`. Editing a contact keeps it. **Export ADIF** writes it as `APP_QSOX_RECORD_ID`, and **Import ADIF** reads it
+back. A contact imported with an ID that's already in the database is a copy, and gets a new one. A database from before
+26.12.41 gets IDs the first time a newer QSOXchange opens it; an older QSOXchange still opens it, and ignores them.
+
+Record IDs are how a [field computer](Field-Computers)'s contacts are sent home only once. Hand-off files (**Log ▾ › Save a
+hand-off file…** and **Take a hand-off file…**) are for that: see [No network? Use files](Field-Computers#no-network-use-files).
+
 ## Other pictures and files
 
 - **World map**: **⤓** saves a PNG. See [World map](World-Map#saving).
