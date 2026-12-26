@@ -31,8 +31,8 @@ QSOXchange connects to these services only when you turn them on, or use the fea
 | **Club Log** | Your Club Log login and the contacts you upload |
 | **LoTW** (ARRL) | Contacts are signed and uploaded by ARRL's TQSL program on your computer. Your LoTW username and password fetch your confirmations. |
 | **eQSL** | Your eQSL username and password and the contacts you upload. Your eQSL inbox is fetched. |
-| **POTA** (pota.app) | Spot me sends your callsign, park, frequency, mode and comment, which are published as a spot. Park spots and the park list are downloaded. |
-| **ParksnPeaks** | Your ParksnPeaks user ID and API key, and your self-spots (callsign, park, frequency, mode, comment). Park spots and the VKFF park list are downloaded. |
+| **POTA** (pota.app) | Spot me sends your callsign, park, frequency, mode and comment, which are published as a spot. Spotting another activator at a POTA park (from 26.12.41) sends their callsign, park, frequency, mode and comment, with your callsign as the spotter. Park spots and the park list are downloaded. |
+| **ParksnPeaks** | Your ParksnPeaks user ID and API key, and your spots, of yourself or another activator (callsign, park, frequency, mode, comment, and you as the spotter). Park spots and the VKFF park list are downloaded. |
 | **DX cluster** (the node you choose) | Your callsign, to log in. Spots you send are published to the cluster. |
 | **Reverse Beacon Network and PSK Reporter** | Your callsign, to find who is hearing you |
 | **Microsoft OneDrive** or **Dropbox** (cloud backups, from 26.12.38) | Your database backups, uploaded to QSOXchange's own folder in your own account. You sign in on the provider's own page; QSOXchange keeps only the sign-in it's given, in a file on your computer that only you can read, and never sees your password. It can reach only its own folder. Disconnecting removes the sign-in from your computer. |

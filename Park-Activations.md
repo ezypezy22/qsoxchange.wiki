@@ -167,5 +167,8 @@ From your everyday log:
   or in a summit log, and needs the internet; spots are fetched at most once a minute;
 - or set a contact's **Park** in its edit window (double-click it in the log).
 
+To spot an activator you're working, so other hunters find them, tick **POTA/SOTA activation** in the spot box: see
+[Spotting a park or summit activator](DX-Cluster-and-Spots#spotting-a-park-or-summit-activator).
+
 Parks are kept in the contact's ADIF fields (`POTA_REF`, `WWFF_REF`, `SIG` and `SIG_INFO`), so they go out in exports and to the
 online logs. The log's **Role** column tags the contact **Hunt** (from 26.12.36). **Awards** has **POTA parks hunted** and **WWFF references hunted**.

@@ -90,6 +90,24 @@ hidden from the tile, the [band spectrum](Band-Spectrum) and the DXpedition aler
 
 A spot is sent only while the cluster is connected.
 
+### Spotting a park or summit activator
+
+> **New in 26.12.41.**
+
+In any log, tick **POTA/SOTA activation** in the spot box and type the park or summit the station is at (`US-0034`, `VKFF-0195`,
+`AUS-0133`, `W4C/CM-001`). The park's name shows under it, to check it's the one meant.
+
+- The cluster spot starts with it (`DX 14285.0 W4EEE POTA US-0034 SSB`), as hunters filter for.
+- A **POTA** park is spotted on pota.app too, and a **VKFF** park on ParksnPeaks (with your user ID and API key in **Settings ›
+  Integrations › ParksnPeaks**), with you as the spotter. Give the mode for these; it starts as the entry line's or the contact's.
+- A **SOTA** summit or an **AUSParks** park goes to the cluster only: SOTAwatch and AUSParks take spots only signed in to their own
+  websites.
+- With no cluster connected, a POTA or VKFF spot still goes to its site. Each place is tried on its own, and what went where, or
+  didn't, is said.
+
+The box starts ticked, with the park filled in, when QSOXchange already knows it: a park spot you clicked, or a park found in the
+spots for the call (see [Hunting parks](Park-Activations#hunting-parks)), or a hunter's or chaser's contact spotted from the log.
+
 ## When you're spotted
 
 A spot of your own callsign (a portable suffix counts) shows as a red row that flashes for five minutes in the DX cluster tile, and

@@ -50,6 +50,9 @@ Importing ADIF reads them back (from `SOTA_REF`, or `SIG` SOTA with `SIG_INFO`).
 From your everyday log, set a contact's **Summit** in its edit window (double-click it in the log). It's kept in `SOTA_REF`, so it
 goes out in exports, and the contact is tagged **Chase** in the log's Role column.
 
+To spot a summit activator you're chasing, tick **POTA/SOTA activation** in the spot box and type the summit: it goes to the DX
+cluster, at the start of the comment (see [Spotting a park or summit activator](DX-Cluster-and-Spots#spotting-a-park-or-summit-activator)).
+
 ## See also
 
 - [Park activations](Park-Activations): POTA and WWFF, which work much the same way.
