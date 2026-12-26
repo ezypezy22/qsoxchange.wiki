@@ -53,3 +53,7 @@ getting through, but PstRotator's answer about where it points isn't coming back
 the address in **Settings › Rotator** is PstRotator's computer in full (four numbers, such as `192.168.1.20`), or `127.0.0.1`
 on the same computer.
 
+**The compass lags a turn and catches up only when it stops:** fixed in 26.12.41. QSOXchange read an answer PstRotator sent
+late as the answer to its next question, so the compass fell further behind as the antenna turned. Update, and it follows the
+turn. If it still lags, or you connect through Hamlib or rotctld, send **About › Copy diagnostics report** taken just after a turn.
+

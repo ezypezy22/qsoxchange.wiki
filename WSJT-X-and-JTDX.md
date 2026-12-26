@@ -43,6 +43,12 @@ Start QSOXchange and let it connect to the radio **before** WSJT-X or JTDX; star
 Only programs on the same computer can connect. If another program already has the port, Radio… says so: close it, or choose
 another port in both.
 
+## A call clicked there goes in the Call box
+
+From 26.12.41 (thanks to Chris, VK3IK), the station you click to work in WSJT-X or JTDX goes straight into QSOXchange's **Call**
+box, with its grid square if it sent one. Its heading, the rotator's **Turn** and its details show at once. A different call you've
+typed in the box yourself is left alone. It needs only the UDP Server above.
+
 ## Needed stations in the decodes
 
 From 26.12.36, a station decoded in WSJT-X or JTDX that you need, or that's on your chase list, gets the same **NEEDED** alert as a
